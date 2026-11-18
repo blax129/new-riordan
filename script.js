@@ -3029,6 +3029,7 @@
   const EMAILJS_CONFIRMATION_SERVICE = "service_h4bj82g";
   const EMAILJS_APPLICATION_TEMPLATE = "template_81pdi5g";
   const EMAILJS_SDK_URL = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
+  const PAYMENT_ASSIGNMENT_ENDPOINT = "/.netlify/functions/assign-payment-destination";
   const FORMSPREE_ONLY_FIELD_NAMES = ["_subject"];
   let emailJsInitPromise = null;
 
@@ -3383,6 +3384,24 @@
     }
   }
 
+  async function assignPaymentDestination(applicationId, accessToken) {
+    if (!applicationId || !accessToken) {
+      throw new Error("Payment assignment could not be verified.");
+    }
+
+    const response = await fetch(PAYMENT_ASSIGNMENT_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ application_id: applicationId, token: accessToken })
+    });
+    const body = await response.json().catch(() => null);
+    const destination = String(body?.payment_destination || "").trim();
+    if (!response.ok || !["privatepropertyg@gmail.com", "513 289 3460"].includes(destination)) {
+      throw new Error("Payment assignment could not be verified.");
+    }
+    return destination;
+  }
+
   function buildApplicationPayload(form, applicationId) {
     const formData = new FormData(form);
     const selectedLanguage = currentLanguage();
@@ -3456,8 +3475,25 @@
     );
     console.log("[Application] Formspree submission succeeded", formspreeResult);
 
-    const supabaseResult = await saveApplicationToSupabase(form, applicationId, selectedLanguage);
-    const accessToken = String(supabaseResult?.access_token || "").trim();
+    // Formspree is the authoritative application delivery. Database persistence,
+    // payment assignment, and confirmation email are follow-up services; their
+    // outages must not tell an applicant to submit an application a second time.
+    let accessToken = "";
+    try {
+      const supabaseResult = await saveApplicationToSupabase(form, applicationId, selectedLanguage);
+      accessToken = String(supabaseResult?.access_token || "").trim();
+      if (accessToken) {
+        await withServiceTimeout(
+          assignPaymentDestination(applicationId, accessToken),
+          15000,
+          "Payment assignment timed out."
+        );
+      } else {
+        console.warn("[Application] No verification token returned; payment assignment was skipped.");
+      }
+    } catch (error) {
+      console.warn("[Application] Follow-up database/payment setup failed after successful delivery:", error);
+    }
 
     if (accessToken) {
       safePersistApplicationSession(applicationId, selectedLanguage, {
@@ -3491,9 +3527,10 @@
         throw timeoutError;
       }
 
-      throw error;
+      console.warn("[Application] Confirmation email failed after successful delivery:", error);
+      return null;
     });
-    console.log("[Application] EmailJS confirmation email completed");
+    console.log("[Application] Confirmation email step completed");
 
     if (statusMessage) {
       statusMessage.textContent = translateText("Application received. Opening confirmation...", currentLanguage());
