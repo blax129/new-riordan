@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Review and edit your Westbridge Properties rental application before continuing.">
+  <title>Review Application | Westbridge Properties</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="apply-page review-application-page">
+  <div id="application-loading-screen" role="status" aria-label="Loading Westbridge Properties">
+    <img src="/westbridge-wordmark.svg" alt="" width="240" height="60" fetchpriority="high" decoding="async">
+  </div>
+  <header class="site-header back-nav">
+    <div class="container header-inner">
+      <a class="back-button" id="review-back-to-application" href="apply.html" aria-label="Back to application" title="Back to application">
+        <span class="back-button-icon" aria-hidden="true">←</span>
+        <span>Back</span>
+      </a>
+    </div>
+  </header>
+  <div class="apply-page-stepper-wrap apply-page-stepper-wrap--at-review" aria-label="Application progress overview">
+    <p class="apply-page-stepper__status" aria-live="polite"><span class="sr-only">Step 2 of 4:</span> Review</p>
+    <ol class="apply-page-stepper">
+      <li class="apply-page-step is-done"><span class="apply-page-step__node"><span class="apply-page-step__marker" aria-hidden="true">✓</span><span class="apply-page-step__label">Application</span></span><span class="apply-page-step__rail is-done" aria-hidden="true"></span></li>
+      <li class="apply-page-step is-active" aria-current="step"><span class="apply-page-step__node"><span class="apply-page-step__marker" aria-hidden="true">2</span><span class="apply-page-step__label">Review</span></span><span class="apply-page-step__rail is-partial" aria-hidden="true"></span></li>
+      <li class="apply-page-step is-upcoming"><span class="apply-page-step__node"><span class="apply-page-step__marker" aria-hidden="true">3</span><span class="apply-page-step__label">Payment</span></span><span class="apply-page-step__rail" aria-hidden="true"></span></li>
+      <li class="apply-page-step is-upcoming"><span class="apply-page-step__node"><span class="apply-page-step__marker" aria-hidden="true">4</span><span class="apply-page-step__label">Confirmation</span></span></li>
+    </ol>
+  </div>
+  <main class="section review-main">
+    <div class="container narrow">
+      <div class="review-intro">
+        <h1>Review your application</h1>
+        <p>Review the information you entered. Use a section’s edit button to make changes before continuing to payment.</p>
+      </div>
+      <div class="review-message" id="review-message" role="status" hidden></div>
+      <div id="application-review" class="application-review" aria-live="polite"></div>
+      <form
+        class="application-form review-submit-form"
+        id="application-form"
+        method="post"
+        data-confirmation="payment.html"
+        data-send-email-notification="true"
+        data-formspree-endpoint="https://formspree.io/f/mdeonjen"
+        data-emailjs-service="service_h4bj82g"
+        data-emailjs-template="template_81pdi5g"
+        data-emailjs-public-key="SSTlr7vq0twaIZBQB"
+        data-recipient-email="privatepropertyg@gmail.com"
+      >
+        <button class="button button-primary button-full submit-button" id="review-continue" type="submit" disabled>Submit application and continue to payment instructions</button>
+        <p class="form-status" id="application-form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="/apply-scripts/i18n-extensions.js"></script>
+  <script src="/apply-scripts/i18n-apply-form.js"></script>
+  <script src="/apply-scripts/js/supabase-config.js"></script>
+  <script src="/apply-scripts/js/supabase-api.js"></script>
+  <script src="/apply-scripts/script.js"></script>
+  <script src="/apply-scripts/review-application.js"></script>
+</body>
+</html>

@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Complete a private rental application for review by Property Management Group.">
-  <title>Rental Application | Property Management Group</title>
-  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="image/logo.png" type="image/png" sizes="512x512">
-  <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+  <meta name="description" content="Complete the Westbridge Properties rental application for review. Each adult applicant should submit a separate form.">
+  <title>Rental Application | Westbridge Properties</title>
+  <link rel="icon" href="/westbridge-logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Property Management Group">
-  <meta property="og:title" content="Rental Application | Property Management Group">
-  <meta property="og:description" content="Complete a private rental application for review by Property Management Group.">
-  <meta property="og:image" content="https://privatepromanagement.com/image/og-share.png">
+  <meta property="og:site_name" content="Westbridge Properties">
+  <meta property="og:title" content="Rental Application | Westbridge Properties">
+  <meta property="og:description" content="Complete the Westbridge Properties rental application for review. Each adult applicant should submit a separate form.">
+  <meta property="og:image" content="/westbridge-logo.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rental Application | Property Management Group">
-  <meta name="twitter:description" content="Complete a private rental application for review by Property Management Group.">
-  <meta name="twitter:image" content="https://privatepromanagement.com/image/og-share.png">
+  <meta name="twitter:title" content="Rental Application | Westbridge Properties">
+  <meta name="twitter:description" content="Complete the Westbridge Properties rental application for review. Each adult applicant should submit a separate form.">
+  <meta name="twitter:image" content="/westbridge-logo.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="apply-page">
+  <div id="application-loading-screen" role="status" aria-label="Loading Westbridge Properties">
+    <img src="/westbridge-wordmark.svg" alt="" width="240" height="60" fetchpriority="high" decoding="async">
+  </div>
   <header class="site-header back-nav">
     <div class="container header-inner">
       <button class="back-button" type="button" data-fallback-home="index.html" aria-label="Back">
@@ -39,7 +41,7 @@
       <li class="apply-page-step is-active" aria-current="step">
         <span class="apply-page-step__node">
           <span class="apply-page-step__marker" aria-hidden="true">
-            <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7.2L5.6 10.3L11.5 3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span aria-hidden="true">1</span>
           </span>
           <span class="apply-page-step__label">Application</span>
         </span>
@@ -73,6 +75,7 @@
       <div class="container narrow">
         <h1>Rental Application</h1>
         <p class="hero-copy">Complete the form below to begin your application process.</p>
+        <p class="application-edit-guidance" id="application-edit-guidance" role="status" hidden></p>
       </div>
     </section>
 
@@ -81,7 +84,8 @@
         <form
           class="application-form"
           id="application-form"
-          data-confirmation="application-received.html"
+          data-confirmation="review-application.html"
+          method="post"
           data-formspree-endpoint="https://formspree.io/f/mdeonjen"
           data-emailjs-service="service_h4bj82g"
           data-emailjs-template="template_81pdi5g"
@@ -92,21 +96,21 @@
           <input type="hidden" name="application_id" value="">
           <input type="hidden" name="selected-language" value="">
           <input type="hidden" name="support_email" value="privatepropertyg@gmail.com">
-          <input type="hidden" name="_subject" value="New Rental Application - Property Management Group">
-          <fieldset>
-            <legend>Property Information</legend>
+          <input type="hidden" name="_subject" value="New Rental Application - Westbridge Properties">
+          <fieldset id="property-information">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m3 10 9-7 9 7M5.5 9v11h13V9M9 20v-7h6v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Property Information</legend>
             <label for="property">Property applying for</label>
             <input id="property" name="property" type="text" placeholder="Your answer">
 
             <label for="application-date">Date of Application</label>
-            <input id="application-date" name="application-date" type="date" placeholder="Your answer" required>
+            <input id="application-date" name="application-date" type="date" required>
 
             <label for="move-date">Desired move-in date</label>
-            <input id="move-date" name="move-date" type="date" placeholder="Your answer" required>
+            <input id="move-date" name="move-date" type="date" required>
 
-            <label for="lease-term">lease duration</label>
+            <label for="lease-term">Lease duration</label>
             <select id="lease-term" name="lease-term">
-              <option value="">choose lease duration</option>
+              <option value="">Choose lease duration</option>
               <option value="Month to month">Month to month</option>
               <option value="6 months">6 months</option>
               <option value="12 months (1 year)">12 months (1 year)</option>
@@ -116,8 +120,8 @@
             </select>
           </fieldset>
 
-          <fieldset>
-            <legend>Applicant Information</legend>
+          <fieldset id="applicant-information">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 20c.5-4 3.1-6 7.5-6s7 2 7.5 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>Applicant Information</legend>
             <label for="full-name">Full legal name (First, Middle, Last)</label>
             <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Your answer" required>
 
@@ -128,7 +132,7 @@
             <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your answer" required>
 
             <label for="dob">Date of birth</label>
-            <input id="dob" name="dob" type="date" placeholder="Your answer" required>
+            <input id="dob" name="dob" type="date" required>
 
             <label for="residency-status">Citizenship/Residency Status</label>
             <select id="residency-status" name="residency-status">
@@ -140,8 +144,8 @@
             </select>
           </fieldset>
 
-          <fieldset>
-            <legend>Residency History</legend>
+          <fieldset id="residency-history">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7"/></svg></span>Residency History</legend>
             <label for="current-address">Current Address (With Dates Of Residency)</label>
             <input id="current-address" name="current-address" type="text" placeholder="Your answer">
 
@@ -150,8 +154,8 @@
 
           </fieldset>
 
-          <fieldset>
-            <legend>Employment &amp; Income</legend>
+          <fieldset id="employment-income">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Employment &amp; Income</legend>
             <label for="employer">Current Employer</label>
             <input id="employer" name="employer" type="text" placeholder="Your answer">
 
@@ -171,8 +175,8 @@
 
           </fieldset>
 
-          <fieldset>
-            <legend>Financial and Background</legend>
+          <fieldset id="financial-background">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 20 6v5c0 5-3.3 8.5-8 10-4.7-1.5-8-5-8-10V6l8-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.5 12 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Financial and Background</legend>
             <label for="credit-score">Credit Score</label>
             <input id="credit-score" name="credit-score" type="number" min="300" max="850" inputmode="numeric" placeholder="Your answer">
 
@@ -197,8 +201,8 @@
             <textarea id="convicted-explanation" name="convicted-explanation" rows="1" placeholder="Your answer"></textarea>
           </fieldset>
 
-          <fieldset>
-            <legend>Additional Information</legend>
+          <fieldset id="additional-information">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="4" width="14" height="17" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M9 4.5h6M9 10h6M9 14h6M9 18h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>Additional Information</legend>
             <label for="reason-moving">Reason For Moving</label>
             <textarea id="reason-moving" name="reason-moving" rows="2" placeholder="Your answer"></textarea>
 
@@ -245,8 +249,8 @@
             </select>
           </fieldset>
 
-          <fieldset>
-            <legend>Emergency Contact</legend>
+          <fieldset id="emergency-contact">
+            <legend><span class="form-section-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h3l1.5 4-2 1.5a15 15 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5 7.7 2 2 0 0 1 7 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Emergency Contact</legend>
             <label for="emergency-contact-full">Emergency Contact, Full Name, Relationship And Phone</label>
             <textarea id="emergency-contact-full" name="emergency-contact-full" rows="2" placeholder="Your answer"></textarea>
           </fieldset>
@@ -267,21 +271,24 @@
                 </div>
               </div>
 
-              <div class="agreement-panel__body">
-                <section class="agreement-panel__section" aria-labelledby="agreement-certification-heading">
-                  <h4 class="agreement-panel__section-title" id="agreement-certification-heading">Application certification</h4>
-                  <p>I certify that all information provided in this application is complete and accurate to the best of my knowledge. I understand that providing false or misleading information may result in denial of my application, and I authorize the landlord/property manager to verify the information provided.</p>
-                </section>
-                <section class="agreement-panel__section" aria-labelledby="agreement-fee-heading">
-                  <h4 class="agreement-panel__section-title" id="agreement-fee-heading">Fee &amp; next steps</h4>
-                  <p>I also understand that payment instructions for the refundable application fee will be provided after submission. Once payment is confirmed, my application will proceed to the review, approval, and next processing steps.</p>
-                </section>
+              <div class="agreement-panel__details is-collapsed">
+                <div class="agreement-panel__body" id="agreement-full-text">
+                  <section class="agreement-panel__section" aria-labelledby="agreement-certification-heading">
+                    <h4 class="agreement-panel__section-title" id="agreement-certification-heading">Application certification</h4>
+                    <p>I certify that all information provided in this application is complete and accurate to the best of my knowledge. I understand that providing false or misleading information may result in denial of my application, and I authorize the landlord/property manager to verify the information provided.</p>
+                  </section>
+                  <section class="agreement-panel__section" aria-labelledby="agreement-fee-heading">
+                    <h4 class="agreement-panel__section-title" id="agreement-fee-heading">Fee &amp; next steps</h4>
+                    <p>I understand that my application will be reviewed after submission. If a refundable application fee applies, payment instructions will be sent to me individually after review. I will wait for those instructions before paying.</p>
+                  </section>
+                </div>
+                <button class="agreement-panel__read-more" type="button" aria-expanded="false" aria-controls="agreement-full-text">Read more</button>
               </div>
 
               <div class="agreement-panel__confirm">
                 <label class="agreement-panel__label" for="agreement">
                   <input id="agreement" name="agreement" type="checkbox" required aria-labelledby="final-step-heading agreement-confirm-text">
-                  <span class="agreement-panel__label-text" id="agreement-confirm-text">I have read and agree to the statements above.</span>
+                  <span class="agreement-panel__label-text" id="agreement-confirm-text">I agree to the statements above.</span>
                 </label>
 
                 <div class="agreement-panel__privacy-card" aria-labelledby="agreement-privacy-heading">
@@ -296,7 +303,7 @@
                   </div>
                   <label class="agreement-panel__label agreement-panel__label--consent" for="privacy-consent">
                     <input id="privacy-consent" name="privacy-consent" type="checkbox" required aria-labelledby="agreement-privacy-heading privacy-consent-text">
-                    <span class="agreement-panel__label-text agreement-panel__label-text--consent" id="privacy-consent-text">I consent to the collection, storage, verification, and processing of the information provided in this application for rental screening, application review, communication, and related property management purposes.</span>
+                    <span class="agreement-panel__label-text agreement-panel__label-text--consent" id="privacy-consent-text">I agree to the collection, storage, verification, and processing of the information provided in this application for rental screening, application review, communication, and related property management purposes.</span>
                   </label>
                   <p class="agreement-panel__security-note" role="note">
                     <span class="agreement-panel__security-icon" aria-hidden="true">
@@ -305,21 +312,20 @@
                         <path d="M6 8l1.25 1.25L10 6.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
                       </svg>
                     </span>
-                    <span class="agreement-panel__security-copy">Your information is transmitted securely and used only for application processing and communication purposes.</span>
+                    <span class="agreement-panel__security-copy">Your application is sent through third-party services used for application processing and communication. Review the Privacy Notice for details.</span>
                   </p>
                 </div>
 
                 <div class="agreement-panel__payment-method" aria-labelledby="agreement-payment-method-heading">
-                  <p class="agreement-panel__payment-method-title" id="agreement-payment-method-heading">Payment method for the fee</p>
-                  <div class="agreement-panel__payment-method-logo">
-                    <img src="image/chime-logo.png" alt="Chime" width="56" height="56" loading="lazy" decoding="async">
-                  </div>
+                  <p class="agreement-panel__payment-method-title" id="agreement-payment-method-heading">Payment instructions</p>
+                  <p class="agreement-panel__payment-method-note">After your application is submitted, you will receive the payment email and instructions for the refundable application fee.</p>
                 </div>
+
               </div>
             </div>
           </fieldset>
 
-          <button class="button button-primary button-full submit-button" type="submit">Submit Application</button>
+          <button class="button button-primary button-full submit-button" id="application-submit-button" type="submit">Review application</button>
           <p class="form-status" id="application-form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -327,10 +333,10 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="i18n-extensions.js"></script>
-  <script src="i18n-apply-form.js"></script>
-  <script src="js/supabase-config.js"></script>
-  <script src="js/supabase-api.js"></script>
-  <script src="script.js"></script>
+  <script src="/apply-scripts/i18n-extensions.js"></script>
+  <script src="/apply-scripts/i18n-apply-form.js"></script>
+  <script src="/apply-scripts/js/supabase-config.js"></script>
+  <script src="/apply-scripts/js/supabase-api.js"></script>
+  <script src="/apply-scripts/script.js"></script>
 </body>
 </html>

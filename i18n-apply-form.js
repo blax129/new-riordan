@@ -381,6 +381,12 @@
       fr: "Mode de paiement des frais",
       ar: "طريقة دفع الرسوم"
     },
+    "If applicable, Chime is available for your application fee payment.": {
+      es: "Si corresponde, Chime está disponible para pagar la tarifa de solicitud.",
+      zh: "如适用，您可以使用 Chime 支付申请费。",
+      fr: "Si nécessaire, Chime est disponible pour le paiement de vos frais de demande.",
+      ar: "إذا انطبق ذلك، يتوفر Chime لدفع رسوم طلبك."
+    },
     "I certify that all information provided in this application is complete and accurate to the best of my knowledge. I understand that providing false or misleading information may result in denial of my application, and I authorize the landlord/property manager to verify the information provided.": {
       es: "Certifico que toda la información proporcionada en esta solicitud es completa y exacta según mi leal saber y entender. Entiendo que proporcionar información falsa o engañosa puede resultar en la denegación de mi solicitud, y autorizo al propietario o administrador de la propiedad a verificar la información proporcionada.",
       zh: "本人证明本申请所提供的信息据本人所知完整准确。本人理解提供虚假或误导信息可能导致申请被拒，并授权房东/物业管理人员核实所提供的信息。",

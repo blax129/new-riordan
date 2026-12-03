@@ -1,5 +1,10 @@
 .env
 .env.*
 documents/
+node_modules/
+dist/
 **/service_role*
 **/*service-role*
+
+# Local Netlify folder
+.netlify

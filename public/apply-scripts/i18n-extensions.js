@@ -1029,18 +1029,18 @@
 
   global.__PPM_PAGE_TITLES__ = {
     "index.html": {
-      en: "Property Management Group | Private Property Manager",
-      es: "Property Management Group | Administrador Privado de Propiedades",
-      zh: "Property Management Group | 私人物业经理",
-      fr: "Property Management Group | Gestionnaire privé de propriétés",
-      ar: "Property Management Group | مدير عقارات خاص"
+      en: "Westbridge Properties",
+      es: "Westbridge Properties",
+      zh: "Westbridge Properties",
+      fr: "Westbridge Properties",
+      ar: "Westbridge Properties"
     },
     "apply.html": {
       en: "Rental Application | Westbridge Properties",
       es: "Solicitud de alquiler | Westbridge Properties",
-      zh: "租赁申请 | Property Management Group",
-      fr: "Demande de location | Property Management Group",
-      ar: "طلب إيجار | Property Management Group"
+      zh: "租赁申请 | Westbridge Properties",
+      fr: "Demande de location | Westbridge Properties",
+      ar: "طلب إيجار | Westbridge Properties"
     },
     "review-application.html": {
       en: "Review Application | Westbridge Properties",
@@ -1071,11 +1071,11 @@
       ar: "تأكيد الدفع | Westbridge Properties"
     },
     "privacy-notice.html": {
-      en: "Privacy Notice | Property Management Group",
-      es: "Aviso de privacidad | Property Management Group",
-      zh: "隐私声明 | Property Management Group",
-      fr: "Avis de confidentialité | Property Management Group",
-      ar: "إشعار الخصوصية | Property Management Group"
+      en: "Privacy Notice | Westbridge Properties",
+      es: "Aviso de privacidad | Westbridge Properties",
+      zh: "隐私声明 | Westbridge Properties",
+      fr: "Avis de confidentialité | Westbridge Properties",
+      ar: "إشعار الخصوصية | Westbridge Properties"
     }
   };
 })(
