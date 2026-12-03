@@ -4,276 +4,88 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>Payment Receipt | Property Management Group</title>
-  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
+  <title>Payment Receipt | Westbridge Properties</title>
+  <link rel="icon" href="/westbridge-logo.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
   <style>
     body.receipt-page {
-      background: #f4f6fb;
-      color: #0f172a;
+      background: linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 58%, #e9dfd2 100%) !important;
+      color: #4b1728;
     }
-
-    .receipt-wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-
-    .receipt-toolbar {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-
-    .receipt-sheet {
-      position: relative;
-      overflow: hidden;
-      background: #fff;
-      border: 1px solid #dbe3f0;
-      border-radius: 12px;
-      padding: 32px 28px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-    }
-
-    .receipt-watermark {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      pointer-events: none;
-      font-size: clamp(2rem, 8vw, 4.5rem);
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: rgba(148, 163, 184, 0.22);
-      transform: rotate(-24deg);
-      text-align: center;
-      line-height: 1.1;
-      padding: 16px;
-    }
-
-    .receipt-header {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      align-items: flex-start;
-      border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 18px;
-      margin-bottom: 20px;
-    }
-
-    .receipt-brand img {
-      width: 56px;
-      height: 56px;
-      object-fit: contain;
-    }
-
-    .receipt-brand h1 {
-      margin: 8px 0 0;
-      font-size: 1.25rem;
-    }
-
-    .receipt-meta {
-      text-align: right;
-      font-size: 0.92rem;
-      color: #475569;
-    }
-
-    .receipt-title {
-      margin: 0 0 8px;
-      font-size: 1.5rem;
-    }
-
-    .receipt-notice {
-      margin: 0 0 20px;
-      padding: 12px 14px;
-      border-radius: 8px;
-      background: #fff7ed;
-      border: 1px solid #fed7aa;
-      color: #9a3412;
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    .receipt-grid {
-      display: grid;
-      gap: 10px;
-    }
-
-    .receipt-row {
-      display: grid;
-      grid-template-columns: minmax(140px, 190px) 1fr;
-      gap: 10px 16px;
-      font-size: 0.98rem;
-      line-height: 1.45;
-    }
-
-    .receipt-row dt {
-      margin: 0;
-      color: #64748b;
-      font-weight: 600;
-    }
-
-    .receipt-row dd {
-      margin: 0;
-      overflow-wrap: anywhere;
-    }
-
-    .receipt-status {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .receipt-status--pending {
-      background: #fef3c7;
-      color: #92400e;
-    }
-
-    .receipt-status--paid {
-      background: #dcfce7;
-      color: #166534;
-    }
-
-    .receipt-status--rejected {
-      background: #fee2e2;
-      color: #991b1b;
-    }
-
-    .receipt-paid-banner {
-      display: none;
-      margin: 0 0 16px;
-      padding: 12px 14px;
-      border-radius: 8px;
-      background: #ecfdf5;
-      border: 1px solid #86efac;
-      color: #166534;
-      font-weight: 700;
-      text-align: center;
-      letter-spacing: 0.06em;
-    }
-
-    .receipt-sheet.is-paid .receipt-watermark,
-    .receipt-sheet.is-paid .receipt-notice {
-      display: none;
-    }
-
-    .receipt-sheet.is-paid .receipt-paid-banner {
-      display: block;
-    }
-
-    .receipt-error {
-      background: #fff;
-      border: 1px solid #fecaca;
-      color: #991b1b;
-      border-radius: 10px;
-      padding: 16px;
-    }
-
+    .westbridge-receipt-wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+    .receipt-toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+    .receipt-sheet { position: relative; overflow: hidden; background: rgba(255,255,255,.88); border: 1px solid #d9cbc0; border-radius: 16px; padding: 32px 28px; box-shadow: 0 18px 42px rgba(75,23,40,.10); }
+    .receipt-watermark { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; font-size: clamp(2rem,8vw,4.5rem); font-weight: 800; letter-spacing: .08em; color: rgba(165,138,78,.18); transform: rotate(-24deg); text-align: center; line-height: 1.1; padding: 16px; }
+    .receipt-header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; border-bottom: 1px solid #d9cbc0; padding-bottom: 18px; margin-bottom: 20px; }
+    .receipt-brand img { width: 56px; height: 56px; object-fit: contain; }
+    .receipt-brand h1 { margin: 8px 0 0; color: #4b1728; font-size: 1.25rem; }
+    .receipt-meta { text-align: right; font-size: .92rem; color: #766a66; }
+    .receipt-title { margin: 0 0 8px; color: #4b1728; font-size: 1.5rem; }
+    .receipt-notice { margin: 0 0 20px; padding: 12px 14px; border-radius: 10px; background: #f7f2eb; border: 1px solid #d9cbc0; color: #766a66; font-size: .95rem; line-height: 1.5; }
+    .receipt-grid { display: grid; gap: 10px; }
+    .receipt-row { display: grid; grid-template-columns: minmax(140px,190px) 1fr; gap: 10px 16px; font-size: .98rem; line-height: 1.45; }
+    .receipt-row dt { margin: 0; color: #927344; font-weight: 700; }
+    .receipt-row dd { margin: 0; color: #4b1728; overflow-wrap: anywhere; }
+    .receipt-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .receipt-status--pending { background: rgba(165,138,78,.15); color: #80662f; }
+    .receipt-status--paid { background: rgba(75,23,40,.12); color: #4b1728; }
+    .receipt-status--rejected { background: #f5dede; color: #8a2738; }
+    .receipt-paid-banner { display: none; margin: 0 0 16px; padding: 12px 14px; border-radius: 10px; background: rgba(75,23,40,.08); border: 1px solid #a58a4e; color: #4b1728; font-weight: 700; text-align: center; letter-spacing: .06em; }
+    .receipt-sheet.is-paid .receipt-watermark, .receipt-sheet.is-paid .receipt-notice { display: none; }
+    .receipt-sheet.is-paid .receipt-paid-banner { display: block; }
+    .receipt-error { background: rgba(255,255,255,.88); border: 1px solid #d9cbc0; color: #8a2738; border-radius: 12px; padding: 16px; }
+    .westbridge-receipt-page .site-header { background: rgba(247,242,235,.94) !important; border-bottom: 1px solid #d9cbc0; }
+    .westbridge-receipt-page .back-button { color: #4b1728; background: rgba(255,255,255,.74); border-color: #d9cbc0; }
+    .westbridge-receipt-page .receipt-toolbar .button-primary { background: #4b1728 !important; color: #f7f2eb !important; border-color: #4b1728 !important; }
     @media print {
-      body.receipt-page {
-        background: #fff;
-      }
-
-      .receipt-toolbar,
-      .site-header {
-        display: none !important;
-      }
-
-      .receipt-wrap {
-        padding: 0;
-        max-width: none;
-      }
-
-      .receipt-sheet {
-        box-shadow: none;
-        border: none;
-        border-radius: 0;
-        padding: 0;
-      }
+      body.receipt-page { background: #fff !important; }
+      .receipt-toolbar, .site-header { display: none !important; }
+      .westbridge-receipt-wrap { padding: 0; max-width: none; }
+      .receipt-sheet { box-shadow: none; border: none; border-radius: 0; padding: 0; }
     }
   </style>
 </head>
-<body class="receipt-page simple-flow-page">
+<body class="receipt-page simple-flow-page westbridge-receipt-page">
   <header class="site-header back-nav">
     <div class="container header-inner">
-      <a href="index.html" class="back-button" id="receiptBackButton" aria-label="Back to home">
+      <a href="index.html" class="back-button" id="receiptBackButton" aria-label="Back to Westbridge Properties">
         <span class="back-button-icon" aria-hidden="true">←</span>
         <span>Back</span>
       </a>
     </div>
   </header>
 
-  <main class="receipt-wrap">
+  <main class="westbridge-receipt-wrap">
     <div class="receipt-toolbar">
       <button type="button" class="button button-primary" id="printReceiptBtn">Print / Save as PDF</button>
     </div>
-
-    <aside class="delivery-notice" id="receiptDeliveryNotice" role="note" aria-label="Receipt email delivery" hidden>
-      <p class="delivery-notice__title" id="receiptDeliveryTitle">About your receipt email</p>
-      <p id="receiptDeliveryBody">When your payment is verified, we email a link to this receipt. If it does not arrive within a few minutes, check your Spam or Promotions folder and mark the message as Not spam.</p>
-    </aside>
-
     <div id="receiptError" class="receipt-error" hidden></div>
-
     <article class="receipt-sheet" id="receiptSheet" hidden>
-      <div class="receipt-watermark" id="receiptWatermark">PENDING VERIFICATION</div>
+      <div class="receipt-watermark" id="receiptWatermark">PENDING REVIEW</div>
       <header class="receipt-header">
         <div class="receipt-brand">
-          <img src="image/logo.png" alt="Property Management Group">
-          <h1>Property Management Group</h1>
+          <img src="/westbridge-logo.webp" alt="Westbridge Properties">
+          <h1>Westbridge Properties</h1>
         </div>
-        <div class="receipt-meta">
-          <div><strong>Receipt</strong></div>
-          <div id="receiptNumberMeta">—</div>
-        </div>
+        <div class="receipt-meta"><div><strong>Payment Receipt</strong></div><div id="receiptNumberMeta">—</div></div>
       </header>
-
-      <h2 class="receipt-title">Payment proof submitted</h2>
+      <h2 class="receipt-title">Payment confirmation submitted</h2>
       <p class="receipt-paid-banner" id="receiptPaidBanner">PAYMENT RECEIVED / PAID</p>
-      <p class="receipt-notice" id="receiptPendingNotice">
-        This document confirms submission of payment evidence and does not confirm cleared funds.
-      </p>
-
+      <p class="receipt-notice" id="receiptPendingNotice">This document confirms submission of payment evidence and does not confirm cleared funds.</p>
       <dl class="receipt-grid">
-        <div class="receipt-row">
-          <dt>Applicant</dt>
-          <dd id="receiptApplicant">—</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Property</dt>
-          <dd id="receiptProperty">—</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Application ID</dt>
-          <dd id="receiptApplicationId">—</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Receipt number</dt>
-          <dd id="receiptNumber">—</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Amount</dt>
-          <dd id="receiptAmount">Pending verification</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Submitted</dt>
-          <dd id="receiptSubmittedAt">—</dd>
-        </div>
-        <div class="receipt-row">
-          <dt>Status</dt>
-          <dd><span class="receipt-status receipt-status--pending" id="receiptStatus">Pending</span></dd>
-        </div>
+        <div class="receipt-row"><dt>Applicant</dt><dd id="receiptApplicant">—</dd></div>
+        <div class="receipt-row"><dt>Property</dt><dd id="receiptProperty">—</dd></div>
+        <div class="receipt-row"><dt>Application ID</dt><dd id="receiptApplicationId">—</dd></div>
+        <div class="receipt-row"><dt>Receipt number</dt><dd id="receiptNumber">—</dd></div>
+        <div class="receipt-row"><dt>Amount</dt><dd id="receiptAmount">Pending review</dd></div>
+        <div class="receipt-row"><dt>Submitted</dt><dd id="receiptSubmittedAt">—</dd></div>
+        <div class="receipt-row"><dt>Status</dt><dd><span class="receipt-status receipt-status--pending" id="receiptStatus">Pending</span></dd></div>
       </dl>
     </article>
   </main>
 
-  <script src="js/supabase-config.js"></script>
-  <script src="js/supabase-api.js"></script>
+  <script src="/apply-scripts/js/supabase-config.js"></script>
+  <script src="/apply-scripts/js/supabase-api.js"></script>
   <script>
     (async function () {
       const params = new URLSearchParams(window.location.search);
@@ -281,93 +93,36 @@
       const errorBox = document.getElementById('receiptError');
       const sheet = document.getElementById('receiptSheet');
       const printBtn = document.getElementById('printReceiptBtn');
-
-      function showError(message) {
-        if (errorBox) {
-          errorBox.textContent = message;
-          errorBox.hidden = false;
-        }
-        if (sheet) {
-          sheet.hidden = true;
-        }
-      }
-
-      function formatDate(value) {
+      const showError = (message) => { errorBox.textContent = message; errorBox.hidden = false; if (sheet) sheet.hidden = true; };
+      const formatDate = (value) => {
         if (!value) return '—';
-        try {
-          return new Intl.DateTimeFormat(undefined, {
-            dateStyle: 'medium',
-            timeStyle: 'short'
-          }).format(new Date(value));
-        } catch (error) {
-          return value;
-        }
-      }
+        try { return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value)); }
+        catch (error) { return value; }
+      };
 
-      function showDeliveryNotice(title, body) {
-        const notice = document.getElementById('receiptDeliveryNotice');
-        const titleNode = document.getElementById('receiptDeliveryTitle');
-        const bodyNode = document.getElementById('receiptDeliveryBody');
-        if (!notice || !titleNode || !bodyNode) return;
-        titleNode.textContent = title;
-        bodyNode.textContent = body;
-        notice.hidden = false;
-      }
-
-      if (!token) {
-        showError('Receipt link is invalid or missing.');
-        return;
-      }
-
-      if (!window.PPM_SUPABASE?.isConfigured?.()) {
-        showError('Receipt service is not configured.');
-        return;
-      }
+      if (!token) { showError('Receipt link is invalid or missing.'); return; }
+      if (!window.PPM_SUPABASE?.isConfigured?.()) { showError('Receipt service is not configured.'); return; }
 
       try {
         const receipt = await window.PPM_SUPABASE.getReceiptByToken(token);
         const status = String(receipt.status || 'pending').toLowerCase();
-
         document.getElementById('receiptApplicant').textContent = receipt.applicant_name || '—';
         document.getElementById('receiptProperty').textContent = receipt.property_address || '—';
         document.getElementById('receiptApplicationId').textContent = receipt.application_id || '—';
         document.getElementById('receiptNumber').textContent = receipt.receipt_number || '—';
         document.getElementById('receiptNumberMeta').textContent = receipt.receipt_number || '—';
         document.getElementById('receiptSubmittedAt').textContent = formatDate(receipt.submitted_at);
-        document.getElementById('receiptAmount').textContent =
-          receipt.amount_display || 'Pending verification';
-
+        document.getElementById('receiptAmount').textContent = receipt.amount_display || 'Pending review';
         const statusNode = document.getElementById('receiptStatus');
         statusNode.textContent = status;
-        statusNode.className = 'receipt-status';
-
-        if (status === 'paid') {
-          sheet.classList.add('is-paid');
-          statusNode.classList.add('receipt-status--paid');
-          document.getElementById('receiptWatermark').hidden = true;
-          showDeliveryNotice(
-            'Confirmation email sent',
-            'We emailed a link to this receipt. If you cannot find it, check your Spam or Promotions folder and mark it as Not spam. You can always return to this page from your browser.'
-          );
-        } else if (status === 'rejected') {
-          statusNode.classList.add('receipt-status--rejected');
-        } else {
-          statusNode.classList.add('receipt-status--pending');
-          showDeliveryNotice(
-            'About your receipt email',
-            'After verification, we will email a link to your updated receipt. If it does not arrive within a few minutes, check Spam or Promotions and mark the message as Not spam.'
-          );
-        }
-
+        statusNode.className = `receipt-status receipt-status--${['paid', 'rejected'].includes(status) ? status : 'pending'}`;
+        if (status === 'paid') { sheet.classList.add('is-paid'); document.getElementById('receiptWatermark').hidden = true; }
         sheet.hidden = false;
       } catch (error) {
-        showError('Could not load this receipt. Please use the link from your confirmation email or page.');
+        showError('Could not load this receipt. Please use the link from your Westbridge confirmation page.');
         console.warn(error);
       }
-
-      if (printBtn) {
-        printBtn.addEventListener('click', () => window.print());
-      }
+      if (printBtn) printBtn.addEventListener('click', () => window.print());
     })();
   </script>
 </body>

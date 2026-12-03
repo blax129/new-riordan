@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Secure application fee payment for your rental application with Property Management Group.">
   <title>Complete Payment | Property Management Group</title>
-  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="image/logo.png" type="image/png" sizes="512x512">
-  <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+  <link rel="icon" href="/westbridge-logo.webp" type="image/webp">
+  <link rel="icon" href="/westbridge-logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Property Management Group">
   <meta property="og:title" content="Complete Payment | Property Management Group">
   <meta property="og:description" content="Secure application fee payment for your rental application with Property Management Group.">
-  <meta property="og:image" content="https://privatepromanagement.com/image/og-share.png">
+  <meta property="og:image" content="/westbridge-logo.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Complete Payment | Property Management Group">
   <meta name="twitter:description" content="Secure application fee payment for your rental application with Property Management Group.">
-  <meta name="twitter:image" content="https://privatepromanagement.com/image/og-share.png">
+  <meta name="twitter:image" content="/westbridge-logo.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -77,6 +77,26 @@
       border: 2px solid #f1f5f9;
     }
 
+    :root {
+      --pp-bg: #f0e9e1 !important;
+      --pp-bg-warm: #f7f2eb !important;
+      --pp-bg-elevated: #ffffff !important;
+      --pp-surface: #ffffff !important;
+      --pp-surface-solid: #ffffff !important;
+      --pp-border: #d9cbc0 !important;
+      --pp-border-soft: #d9cbc0 !important;
+      --pp-primary: #4b1728 !important;
+      --pp-primary-light: #633044 !important;
+      --pp-primary-dark: #32101d !important;
+      --pp-accent-gold: #a58a4e !important;
+      --pp-accent-gold-light: #a58a4e !important;
+      --pp-gold: #a58a4e !important;
+      --pp-gold-light: #927344 !important;
+      --pp-gold-dark: #80662f !important;
+      --pp-text: #4b1728 !important;
+      --pp-muted: #766a66 !important;
+      --pp-soft: #927344 !important;
+    }
     body.payment-premium {
       margin: 0;
       min-height: 100svh;
@@ -1846,18 +1866,100 @@
     html[dir="rtl"] .pp-header-back__icon {
       transform: scaleX(-1);
     }
+
+    #application-loading-screen {
+      align-items: center;
+      background: #f4f5f7;
+      display: flex;
+      inset: 0;
+      justify-content: center;
+      position: fixed;
+      z-index: 9999;
+    }
+    #application-loading-screen img { display: block; height: auto; max-width: 72vw; width: 240px; }
+    #application-loading-screen.is-hidden { display: none; }
+
+    /* Current Westbridge palette and current application-flow stepper. */
+    body.payment-premium {
+      color: #4b1728;
+      background: radial-gradient(ellipse 90% 60% at 50% -8%, rgba(75, 23, 40, .08), transparent 55%), linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 58%, #e9dfd2 100%);
+    }
+    .pp-stepper-wrap { background: linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 100%) !important; border-bottom: 1px solid #d9cbc0 !important; padding-top: 14px; }
+    .pp-stepper-status { color: #4b1728 !important; }
+    .pp-stepper { width: min(100%, 720px); }
+    .pp-step.is-done .pp-step__marker, .pp-step.is-active .pp-step__marker { background: #4b1728 !important; border: 1px solid #4b1728 !important; box-shadow: 0 4px 14px rgba(75, 23, 40, .22) !important; color: #f3eee6 !important; }
+    .pp-step.is-active .pp-step__marker { box-shadow: 0 0 0 3px rgba(75, 23, 40, .12), 0 0 0 5px rgba(165, 138, 78, .24), 0 6px 18px rgba(75, 23, 40, .24) !important; }
+    .pp-step.is-upcoming .pp-step__marker { background: #f7f2eb !important; border: 1.5px solid #a58a4e !important; color: #927344 !important; }
+    .pp-step.is-done .pp-step__label, .pp-step.is-active .pp-step__label { color: #4b1728 !important; }
+    .pp-step.is-upcoming .pp-step__label { color: #927344 !important; }
+    .pp-step__rail { background: #c7b8ae !important; }
+    .pp-step__rail.is-done { background: #4b1728 !important; }
+    .pp-main { background: transparent !important; }
+    .pp-hero__sub { color: #655854; text-align: center; margin-left: auto; margin-right: auto; }
+    .pp-app-summary { margin-left: auto; margin-right: auto; }
+    .pp-app-summary, .pp-card, .pp-upload { border-color: #d9cbc0 !important; box-shadow: 0 16px 38px rgba(75, 23, 40, .08) !important; }
+    .pp-card, .pp-upload { background: rgba(255, 255, 255, .78) !important; }
+    .pp-card__title, .pp-upload h2 { color: #4b1728; }
+    .pp-card__desc, .pp-upload__sub, .pp-card-upgrade p, .pp-hero__sub { color: #766a66; }
+    .pp-card--disabled { background: rgba(255, 255, 255, .58); border-color: #d9cbc0; }
+    .pp-card-status, .pp-submit-btn { background: #4b1728; color: #f3eee6; }
+    .pp-dropzone { border-color: #d9cbc0; background: #f7f2eb; }
+    .pp-dropzone:hover, .pp-dropzone.drag-over, .pp-dropzone:focus-within { border-color: #a58a4e; background: #f0e9e1; }
+    .pp-chime-account, .pp-chime-signup { background: #f7f2eb; border-color: #d9cbc0; }
+    .pp-chime-account__phone, .pp-chime-account__email { color: #4b1728; }
+    .pp-payment-email-panel { margin: 0 0 16px; padding: 16px 18px; border: 1px solid #d9cbc0; border-radius: 14px; background: #fffaf4; }
+    .pp-payment-email-panel__label { display: block; margin: 0 0 6px; color: #766a66; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .pp-payment-email-panel__value { margin: 0 0 12px; color: #4b1728; font: 800 16px/1.35 ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anywhere; }
+    .pp-chime-source { margin: 12px 0 0; font-size: 12px; }
+    .pp-chime-source a { color: #4b1728; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .pp-card--chime > .pp-upload--inline { margin: 18px 0 20px; padding: 18px; background: #f7f2eb !important; border: 1px solid #d9cbc0 !important; border-radius: 16px; box-shadow: none !important; animation: none; }
+    .pp-upload__eyebrow, .pp-section-heading__eyebrow { margin: 0 0 5px; color: #a58a4e; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .pp-card--chime > .pp-upload--inline h2 { margin-bottom: 5px; font-size: 1.08rem; }
+    .pp-card--chime > .pp-upload--inline .pp-upload__sub { margin-bottom: 14px; }
+    .pp-section-heading { margin: 2px 0 14px; }
+    .pp-section-heading h3 { margin: 0; color: #4b1728; font-size: 1.08rem; line-height: 1.25; }
+    .pp-card--chime > .pp-chime-instructions { background: #fffaf4; border-color: #d9cbc0; }
+    .pp-card__icon--chime { width: 88px !important; height: 56px !important; border-radius: 14px !important; background: #00c878 !important; }
+    .pp-card__icon--chime img { object-fit: cover !important; object-position: center top !important; width: 100% !important; height: 100% !important; }
+    /* Keep the payment stepper at the same vertical position as Apply and Review. */
+    .payment-premium.apply-page .pp-stepper-wrap { margin-top: 84px !important; }
+    .pp-copy-btn { color: #4b1728; border-color: #d9cbc0; background: #fff; }
+    .pp-copy-btn:hover { background: #f0e9e1; border-color: #a58a4e; }
+    .pp-notice--trust { background: rgba(165, 138, 78, .1); border-color: rgba(165, 138, 78, .3); color: #4b1728; }
+    .pp-toast { background: #4b1728; }
+    @media (max-width: 639px) {
+      .pp-stepper { padding-top: 2px; }
+      .pp-stepper::before { top: 17px; left: 12%; right: 12%; background: linear-gradient(90deg, #4b1728 0 66.666%, #c7b8ae 66.666% 100%) !important; }
+      .pp-step__marker { width: 34px; height: 34px; }
+      .pp-step__rail { display: none; }
+
+      body.payment-premium { overflow-x: hidden; }
+      .pp-stepper-wrap { margin-top: 84px !important; padding: 14px 12px 12px !important; }
+      .pp-main { width: 100%; padding: 28px 16px 120px !important; }
+      .pp-hero { padding: 0 0 18px; }
+      .pp-hero__sub { font-size: 16px; line-height: 1.55; max-width: 34rem; }
+      .pp-app-summary { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 14px; }
+      .pp-methods { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .pp-card, .pp-upload { min-width: 0; width: 100%; padding: 18px 14px; }
+      .pp-card__head { align-items: flex-start; gap: 10px; }
+      .pp-card__title { font-size: 1.08rem; line-height: 1.25; }
+      .pp-card__desc, .pp-upload__sub { font-size: 14px; line-height: 1.5; }
+      .pp-payment-email-panel { padding: 15px 14px; }
+      .pp-payment-email-panel__value { font-size: 15px; overflow-wrap: anywhere; }
+      .pp-copy-btn { min-height: 48px; width: 100%; }
+      .pp-dropzone { min-height: 140px; padding: 20px 14px; }
+      .pp-bottom { padding-left: 16px; padding-right: 16px; }
+    }
   </style>
 </head>
-<body class="payment-premium">
-  <header class="pp-header">
-    <div class="pp-header__inner">
-      <a href="application-received.html" class="pp-header-back" id="paymentHeaderBack" aria-label="Back to Application Received">
-        <span class="pp-header-back__icon" aria-hidden="true">←</span>
-        <span class="pp-header-back__label">Back</span>
-      </a>
-    </div>
-  </header>
-
+<body class="payment-premium apply-page">
+  <div id="application-loading-screen" role="status" aria-label="Loading Westbridge Properties">
+    <img src="/westbridge-wordmark.svg" alt="" width="240" height="60" fetchpriority="high" decoding="async">
+  </div>
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+  </script>
   <div class="pp-stepper-wrap">
     <p class="pp-stepper-status" aria-live="polite">
       <span class="sr-only">Step 3 of 4:</span> Payment
@@ -1899,7 +2001,7 @@
 
   <main class="pp-main" id="main">
     <header class="pp-hero">
-      <p class="pp-hero__sub">Your application is almost complete. Please submit the $85 refundable application fee using the secure payment method below.</p>
+      <p class="pp-hero__sub">Submit the $85 refundable application fee using the payment method below.</p>
       <dl class="pp-app-summary" id="paymentApplicationSummary" hidden>
         <div class="pp-app-summary__row">
           <dt>Application ID</dt>
@@ -1917,82 +2019,93 @@
     </header>
 
     <div class="pp-methods">
-      <!-- Chime -->
-      <article class="pp-card pp-card--chime" aria-labelledby="chime-title">
+      <!-- Payment email -->
+      <article class="pp-card pp-card--chime" aria-labelledby="payment-email-title">
         <div class="pp-card__head">
           <div class="pp-card__icon pp-card__icon--chime" aria-hidden="true">
-            <img src="image/chime-logo.png" alt="" width="56" height="56" decoding="async">
+            <span aria-hidden="true">@</span>
           </div>
           <div>
-            <h2 class="pp-card__title" id="chime-title">Chime Pay Anyone</h2>
-            <p class="pp-card__desc">Send your refundable application fee securely through Chime using the Pay Anyone feature.</p>
+            <h2 class="pp-card__title" id="payment-email-title">Payment email</h2>
+            <p class="pp-card__desc">Send your $85 refundable application fee to the email address below.</p>
           </div>
         </div>
 
-        <div class="pp-chime-account" aria-label="Chime Pay Anyone payment details">
-          <div class="pp-chime-payment-block">
-            <dl class="pp-chime-account__details pp-chime-account__details--solo">
-              <div class="pp-chime-account__row">
-                <dt>Chime sign</dt>
-                <dd class="pp-chime-account__phone" id="chimeSign" data-copy="$Matthew-Burklow">$Matthew-Burklow</dd>
-              </div>
-            </dl>
-            <div class="pp-chime-copy">
-              <button
-                type="button"
-                class="pp-copy-btn"
-                data-copy-target="chimeSign"
-                data-payment-method="Chime"
-                data-copy-toast="Chime sign copied"
-                aria-label="Copy Chime sign $Matthew-Burklow"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.6"/></svg>
-                Copy Chime sign
-              </button>
-            </div>
-          </div>
-
-          <div class="pp-chime-payment-block">
-            <dl class="pp-chime-account__details pp-chime-account__details--solo">
-              <div class="pp-chime-account__row">
-                <dt>Recipient Name</dt>
-                <dd class="pp-chime-account__email" id="chimeRecipientName" data-copy="Matthew Burklow">Matthew Burklow</dd>
-              </div>
-            </dl>
-            <div class="pp-chime-copy">
-              <button
-                type="button"
-                class="pp-copy-btn"
-                data-copy-target="chimeRecipientName"
-                data-payment-method="Chime"
-                data-copy-toast="Recipient name copied"
-                aria-label="Copy recipient name Matthew Burklow"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.6"/></svg>
-                Copy recipient name
-              </button>
-            </div>
-          </div>
+        <div class="pp-payment-email-panel" aria-label="Payment email">
+          <span class="pp-payment-email-panel__label">Payment email</span>
+          <p class="pp-payment-email-panel__value" id="paymentEmailAddress">propertywestbridge@gmail.com</p>
+          <button
+            type="button"
+            class="pp-copy-btn"
+            data-copy-target="paymentEmailAddress"
+            data-payment-method="Email"
+            data-copy-toast="Payment email copied"
+            aria-label="Copy payment email"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.6"/></svg>
+            Copy payment email
+          </button>
         </div>
 
-        <div class="pp-chime-instructions" aria-label="How to send payment with Chime Pay Anyone">
+        <section class="pp-upload pp-upload--inline" aria-labelledby="upload-title">
+          <div class="pp-upload__eyebrow">Next step</div>
+          <h2 id="upload-title">Upload payment confirmation</h2>
+          <p class="pp-upload__sub">After you send the $85 payment, upload a screenshot or receipt so we can match it to your application.</p>
+
+          <label class="pp-dropzone" id="dropzone" for="fileInput">
+            <span class="pp-dropzone__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M12 16V4M7 9l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 16.5V19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="pp-dropzone__text">
+              <strong>Drag &amp; drop or tap to upload</strong>
+              <span class="pp-dropzone__formats">PNG or JPG · max 5 MB</span>
+            </span>
+            <input type="file" id="fileInput" accept=".png,.jpg,.jpeg,image/png,image/jpeg" aria-describedby="upload-title uploadStatus">
+          </label>
+
+          <div class="pp-upload-status" id="uploadStatus" role="status" aria-live="polite" aria-atomic="true" hidden>
+            <span class="pp-upload-status__spinner" aria-hidden="true"></span>
+            <span class="pp-upload-status__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="pp-upload-status__message" id="uploadStatusMessage"></span>
+          </div>
+
+          <div class="pp-preview" id="filePreview" hidden>
+            <div class="pp-preview__row">
+              <img class="pp-preview__thumb" id="previewThumb" alt="" width="52" height="52" hidden>
+              <div class="pp-preview__meta">
+                <div class="pp-preview__name" id="previewName"></div>
+                <div class="pp-preview__size" id="previewSize"></div>
+              </div>
+              <button type="button" class="pp-preview__remove" id="removeFile">Remove</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="pp-chime-instructions" aria-label="How to send payment by email">
+          <div class="pp-section-heading">
+            <span class="pp-section-heading__eyebrow">Payment flow</span>
+            <h3>How to complete the payment</h3>
+          </div>
           <ol class="pp-steps">
-            <li><span aria-hidden="true">1</span><span>Open the Chime app.</span></li>
-            <li><span aria-hidden="true">2</span><span>Tap Pay Anyone.</span></li>
-            <li><span aria-hidden="true">3</span><span>Enter the Chime sign shown above.</span></li>
-            <li><span aria-hidden="true">4</span><span>Confirm the recipient name is Matthew Burklow before sending $85.</span></li>
-            <li><span aria-hidden="true">5</span><span>After payment, upload your payment confirmation below.</span></li>
+            <li><span aria-hidden="true">1</span><span>Open your banking app or payment service.</span></li>
+            <li><span aria-hidden="true">2</span><span>Send exactly <strong>$85</strong> to the payment email shown above.</span></li>
+            <li><span aria-hidden="true">3</span><span>Include your application ID in the payment note if available.</span></li>
+            <li><span aria-hidden="true">4</span><span>Before confirming, verify the payment email and amount are correct.</span></li>
+            <li><span aria-hidden="true">5</span><span>Save the confirmation screen, then upload it below.</span></li>
           </ol>
         </div>
 
-        <div class="pp-chime-signup" aria-labelledby="chime-signup-title">
+        <div class="pp-chime-signup" hidden aria-labelledby="chime-signup-title">
           <h3 class="pp-chime-signup__title" id="chime-signup-title">Don&rsquo;t Have Chime?</h3>
           <p class="pp-chime-signup__sub">Follow these steps to create a Chime account, then return here to complete your application fee payment.</p>
           <ol class="pp-steps" aria-label="Steps to create a Chime account">
             <li><span aria-hidden="true">1</span><span>Download the official Chime mobile banking app using the links below.</span></li>
             <li><span aria-hidden="true">2</span><span>Open the app and tap Sign Up to begin your application.</span></li>
             <li><span aria-hidden="true">3</span><span>Enter your personal information and complete identity verification as prompted.</span></li>
-            <li><span aria-hidden="true">4</span><span>Once your account is approved, return to this page and send your payment using the Chime sign shown above.</span></li>
+            <li><span aria-hidden="true">4</span><span>Once your account is approved, return to this page and send your payment using the assigned payment email shown above.</span></li>
           </ol>
           <p class="pp-chime-signup__downloads-title" id="chime-downloads-title">Download the Chime App</p>
           <div class="pp-store-buttons" role="group" aria-labelledby="chime-downloads-title">
@@ -2022,7 +2135,7 @@
         <div class="pp-chime-trust">
           <p class="pp-notice pp-notice--trust">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8.7-8 9-4.5-.3-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Please verify the Chime sign and recipient name carefully before sending payment. Your application review will begin once payment confirmation is received.</span>
+            <span>Please verify the payment email and application details carefully before sending payment. Your application review will begin once payment confirmation is received.</span>
           </p>
           <p class="pp-notice pp-notice--trust">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -2077,46 +2190,10 @@
         <p class="pp-card-status">Security Upgrade In Progress</p>
         <div class="pp-card-upgrade">
           <p>Debit and credit card support is currently being expanded as part of our enhanced payment security rollout.</p>
-          <p>In the meantime, applicants may securely complete their payment using Chime Pay Anyone above.</p>
+          <p>In the meantime, applicants may securely complete their payment using the payment email above.</p>
         </div>
       </article>
 
-      <!-- Upload -->
-      <section class="pp-upload" aria-labelledby="upload-title">
-        <h2 id="upload-title">Upload Payment Confirmation</h2>
-        <p class="pp-upload__sub">After payment, upload a screenshot or receipt confirmation.</p>
-
-        <label class="pp-dropzone" id="dropzone" for="fileInput">
-          <span class="pp-dropzone__icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-              <path d="M12 16V4M7 9l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M20 16.5V19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            </svg>
-          </span>
-          <span class="pp-dropzone__text">
-            <strong>Drag &amp; drop or tap to upload</strong>
-            <span class="pp-dropzone__formats">PNG or JPG · max 5 MB</span>
-          </span>
-          <input type="file" id="fileInput" accept=".png,.jpg,.jpeg,image/png,image/jpeg" aria-describedby="upload-title uploadStatus">
-        </label>
-
-        <div class="pp-upload-status" id="uploadStatus" role="status" aria-live="polite" aria-atomic="true" hidden>
-          <span class="pp-upload-status__spinner" aria-hidden="true"></span>
-          <span class="pp-upload-status__dots" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span class="pp-upload-status__message" id="uploadStatusMessage"></span>
-        </div>
-
-        <div class="pp-preview" id="filePreview" hidden>
-          <div class="pp-preview__row">
-            <img class="pp-preview__thumb" id="previewThumb" alt="" width="52" height="52" hidden>
-            <div class="pp-preview__meta">
-              <div class="pp-preview__name" id="previewName"></div>
-              <div class="pp-preview__size" id="previewSize"></div>
-            </div>
-            <button type="button" class="pp-preview__remove" id="removeFile">Remove</button>
-          </div>
-        </div>
-      </section>
     </div>
   </main>
 
@@ -2128,12 +2205,12 @@
 
   <div class="pp-toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="i18n-extensions.js"></script>
-  <script src="i18n-apply-form.js"></script>
-  <script src="js/supabase-config.js"></script>
-  <script src="js/supabase-api.js"></script>
-  <script src="js/payment-amount-scanner.js"></script>
-  <script src="script.js"></script>
+  <script src="/apply-scripts/i18n-extensions.js"></script>
+  <script src="/apply-scripts/i18n-apply-form.js"></script>
+  <script src="/apply-scripts/js/supabase-config.js"></script>
+  <script src="/apply-scripts/js/supabase-api.js"></script>
+  <script src="/apply-scripts/js/payment-amount-scanner.js"></script>
+  <script src="/apply-scripts/script.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script>
     (async function () {
@@ -2144,6 +2221,15 @@
       const EMAILJS_PAYMENT_TEMPLATE_ID = 'template_q4puaat';
       const EMAILJS_SDK_URL = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
       const SUPPORT_EMAIL = 'privatepropertyg@gmail.com';
+      const PAYMENT_EMAIL_ADDRESSES = [
+        'propertywestbridge@gmail.com',
+        'bridgepropertywest@gmail.com',
+        'westpropertybridge@gmail.com',
+        'bridgepropertywes@gmail.com',
+        'propertywestbridg@gmail.com',
+        'wpropertybridge@gmail.com',
+        'westpropertyb@gmail.com'
+      ];
       const MAX_UPLOAD_BYTES = 5 * 1024 * 1024;
       const COMPRESS_IF_LARGER_THAN = 1.2 * 1024 * 1024;
       const COMPRESS_TARGET_BYTES = 4.5 * 1024 * 1024;
@@ -2154,8 +2240,9 @@
       const params = new URLSearchParams(window.location.search);
       const idFromUrl = params.get('applicationId');
       const tokenFromUrl = params.get('token');
+      const paymentEmailFromUrl = params.get('paymentEmail');
       const langFromUrl = params.get('lang');
-      const supportedLanguages = ['en', 'es', 'zh', 'fr', 'ar'];
+      const supportedLanguages = ['en', 'es'];
       const normalizeLanguage = (language) => {
         const value = String(language || '').toLowerCase().split('-')[0];
         return supportedLanguages.includes(value) ? value : 'en';
@@ -2192,6 +2279,14 @@
 
       window.sessionStorage.setItem('latestApplicationLanguage', selectedLanguage);
       window.localStorage.setItem('latestApplicationLanguage', selectedLanguage);
+
+      const paymentEmail = PAYMENT_EMAIL_ADDRESSES.includes(paymentEmailFromUrl)
+        ? paymentEmailFromUrl
+        : PAYMENT_EMAIL_ADDRESSES.includes(window.sessionStorage.getItem('latestPaymentEmail'))
+          ? window.sessionStorage.getItem('latestPaymentEmail')
+          : PAYMENT_EMAIL_ADDRESSES[0];
+      window.sessionStorage.setItem('latestPaymentEmail', paymentEmail);
+      window.localStorage.setItem('latestPaymentEmail', paymentEmail);
 
       let applicantName =
         window.sessionStorage.getItem('latestApplicantName') ||
@@ -2267,19 +2362,23 @@
         if (accessToken) q.set('token', accessToken);
         if (selectedLanguage !== 'en') q.set('lang', selectedLanguage);
         const query = q.toString();
-        return query ? `application-received.html?${query}` : 'application-received.html';
+        return query ? `thankyou.html?${query}` : 'thankyou.html';
       };
 
       const buildThankYouUrl = (proofResult) => {
         const q = new URLSearchParams();
+        if (applicationId) q.set('applicationId', applicationId);
         if (selectedLanguage !== 'en') q.set('lang', selectedLanguage);
         if (proofResult?.receipt_number) q.set('receipt', proofResult.receipt_number);
         if (proofResult?.access_token) q.set('token', proofResult.access_token);
         const query = q.toString();
-        return query ? `thankyou.html?${query}` : 'thankyou.html';
+        return query ? `application-received.html?${query}` : 'application-received.html';
       };
 
       const toast = document.getElementById('toast');
+      const applicationLoadingScreen = document.getElementById('application-loading-screen');
+      const showApplicationLoading = () => applicationLoadingScreen?.classList.remove('is-hidden');
+      const hideApplicationLoading = () => applicationLoadingScreen?.classList.add('is-hidden');
       let toastTimer = null;
 
       const t = (text) => (
@@ -2290,6 +2389,11 @@
 
       const loadedApplication = await loadApplicationFromSupabase();
       renderApplicationSummary(loadedApplication);
+      const paymentEmailElement = document.getElementById('paymentEmailAddress');
+      if (paymentEmailElement) {
+        paymentEmailElement.textContent = paymentEmail;
+        paymentEmailElement.dataset.copy = paymentEmail;
+      }
 
       const headerBack = document.getElementById('paymentHeaderBack');
       if (headerBack) {
@@ -2546,12 +2650,14 @@
           recipient: SUPPORT_EMAIL,
           applicant_email: applicantEmail || 'Not provided',
           applicant_name: applicantName || 'Not provided',
+          payment_email: paymentEmail,
           subject: 'New Payment Screenshot Uploaded',
           message: [
             'New Payment Screenshot Uploaded',
             `Cloudinary image URL: ${imageUrl}`,
             `Application ID: ${applicationId || 'Not provided'}`,
             `Applicant email: ${applicantEmail || 'Not provided'}`,
+            `Payment email: ${paymentEmail}`,
             `Language: ${selectedLanguage}`
           ].join('\n')
         };
@@ -2798,8 +2904,16 @@
 
       async function savePaymentProofToSupabase(uploadResult, scanResult) {
         if (!accessToken || !window.PPM_SUPABASE?.isConfigured?.()) {
-          console.warn('[Payment] Supabase not configured or missing application token — skipping proof save.');
-          return null;
+          console.warn('[Payment] Supabase proof save unavailable; continuing with support-notification fallback.', {
+            hasAccessToken: Boolean(accessToken),
+            configured: Boolean(window.PPM_SUPABASE?.isConfigured?.())
+          });
+          return {
+            receipt_number: `PENDING-${applicationId || Date.now()}`,
+            access_token: '',
+            amount_display: '$85',
+            pending_review: true
+          };
         }
 
         return window.PPM_SUPABASE.submitPaymentProof({
@@ -2876,16 +2990,16 @@
         isSubmitting = true;
         submitBtn.disabled = true;
         submitBtn.classList.add('is-loading');
+        showApplicationLoading();
         const originalButtonText = submitBtn.textContent;
 
         try {
-          submitBtn.textContent = t('Reading screenshot…');
-          setUploadStatus(t('Reading payment amount from screenshot…'), 'loading');
-          const scanResult = await scanPaymentAmount(file);
-
-          submitBtn.textContent = t('Uploading…');
-          setUploadStatus(t('Processing upload...'), 'loading');
-          const uploadResult = await uploadScreenshotToCloudinary(file);
+          submitBtn.textContent = t('Processing…');
+          setUploadStatus(t('Reading screenshot and preparing upload…'), 'loading');
+          const [scanResult, uploadResult] = await Promise.all([
+            scanPaymentAmount(file),
+            uploadScreenshotToCloudinary(file)
+          ]);
 
           submitBtn.textContent = t('Saving receipt…');
           setUploadStatus(t('Saving payment proof…'), 'loading');
@@ -2896,17 +3010,11 @@
           }
 
           savePendingPaymentNotification(uploadResult.secureUrl, uploadResult.publicId, proofResult);
-          setUploadStatus(t('Upload complete. Sending confirmation...'), 'loading');
-
-          submitBtn.textContent = t('Sending confirmation…');
-          setUploadStatus(t('Sending confirmation...'), 'loading');
-
-          try {
-            await sendPaymentSupportNotification(uploadResult.secureUrl);
-            window.sessionStorage.removeItem('pendingPaymentUploadNotification');
-          } catch (emailError) {
-            logPaymentError('EmailJS notification failed after Cloudinary upload', emailError);
-          }
+          // The proof is already saved. Notify support in the background so a
+          // slow third-party email service cannot hold up the applicant.
+          void sendPaymentSupportNotification(uploadResult.secureUrl)
+            .then(() => window.sessionStorage.removeItem('pendingPaymentUploadNotification'))
+            .catch((emailError) => logPaymentError('EmailJS notification failed after Cloudinary upload', emailError));
 
           window.sessionStorage.setItem('latestPaymentReceipt', JSON.stringify({
             receiptNumber: proofResult.receipt_number,
@@ -2915,12 +3023,12 @@
             replay: Boolean(proofResult.replay)
           }));
 
-          setUploadStatus(t('Payment confirmation received successfully.'), 'success', { autoFade: true, fadeDelayMs: 2200 });
+          setUploadStatus(t('Payment confirmation received successfully.'), 'success', { autoFade: true, fadeDelayMs: 900 });
           submitBtn.textContent = t('Confirmation sent');
 
           window.setTimeout(() => {
             window.location.href = buildThankYouUrl(proofResult);
-          }, 2800);
+          }, 350);
         } catch (err) {
           logPaymentError('Payment submission failed', err);
           const rawMessage = err?.text || err?.message || '';
@@ -2931,6 +3039,7 @@
               ? 'Cloudinary upload failed. Please try again.'
               : 'Something went wrong. Please try again.'));
           setUploadStatus(message, 'error');
+          hideApplicationLoading();
           isSubmitting = false;
           submitBtn.disabled = false;
           submitBtn.classList.remove('is-loading');
@@ -2941,3 +3050,4 @@
   </script>
 </body>
 </html>
+

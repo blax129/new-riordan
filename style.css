@@ -3878,6 +3878,92 @@ textarea:focus {
   }
 }
 
+/* Application form section symbols */
+.application-form > fieldset:not(.final-step-fieldset) > legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-section-symbol {
+  display: inline-grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(30, 77, 140, 0.14);
+  border-radius: 10px;
+  color: var(--accent);
+  background: rgba(30, 77, 140, 0.07);
+}
+
+.form-section-symbol svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+/* Match the home page canvas and stack agreement checkboxes below their text. */
+body.apply-page {
+  background: #f0e9e1 !important;
+}
+
+.apply-page .agreement-panel__label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.apply-page .agreement-panel__label-text {
+  order: 1;
+}
+
+.apply-page .agreement-panel__label input[type="checkbox"] {
+  order: 2;
+  margin: 0;
+}
+
+/* Westbridge palette only: preserves the original application copy and layout. */
+.apply-page{background:#f0e9e1;color:#4b1728}
+.apply-page .site-header,.apply-page .apply-page-stepper-wrap{color:#4b1728}
+.apply-page .back-button,.apply-page .apply-page-stepper__status,.apply-page .apply-page-step__label{color:#4b1728}
+.apply-page .page-hero{background:#4b1728;color:#f3eee6}
+.apply-page .page-hero .hero-copy{color:#ddcbc5}
+.apply-page .application-form{background:rgba(255,255,255,.32);border-color:#d9cbc0;box-shadow:0 12px 32px rgba(75,23,40,.045)}
+.apply-page .application-form fieldset{border-color:#d9cbc0}
+.apply-page .application-form legend,.apply-page .application-form label{color:#4b1728}
+.apply-page .application-form input,.apply-page .application-form textarea,.apply-page .application-form select{background:rgba(255,255,255,.52);border-color:#d9cbc0;color:#4b1728}
+.apply-page .application-form input::placeholder,.apply-page .application-form textarea::placeholder{color:#897c75}
+.apply-page .agreement-panel{background:rgba(165,138,78,.09);border-color:rgba(165,138,78,.38);color:#4b1728}
+.apply-page .agreement-panel p,.apply-page .agreement-panel__security-note{color:#625657}
+.apply-page .agreement-panel__privacy-card{background:rgba(255,255,255,.28);border-color:#d9cbc0}
+.apply-page .agreement-panel__privacy-link,.apply-page .privacy-notice-link{color:#4b1728}
+.apply-page .button-primary,.apply-page .submit-button{background:#4b1728;border-color:#4b1728;color:#f3eee6}
+.apply-page .button-primary:hover,.apply-page .button-primary:focus-visible,.apply-page .submit-button:hover,.apply-page .submit-button:focus-visible{background:#633044;border-color:#633044}
+.apply-page .apply-page-step__marker{background:#f0e9e1;border-color:#a58a4e;color:#4b1728}
+.apply-page .apply-page-step.is-active .apply-page-step__marker,.apply-page .apply-page-step.is-done .apply-page-step__marker{background:#4b1728;border-color:#4b1728;color:#f3eee6}
+.apply-page .apply-page-step__rail{background:#d9cbc0}
+.apply-page .apply-page-step__rail.is-partial{background:#c7b8ae}
+.apply-page .site-footer{border-color:#d9cbc0;color:#897c75}
+.apply-page a{color:#4b1728}
+html[data-theme='dark'] .apply-page{background:#111816;color:#edf2ea}
+html[data-theme='dark'] .apply-page .site-header,html[data-theme='dark'] .apply-page .apply-page-stepper-wrap,html[data-theme='dark'] .apply-page .back-button,html[data-theme='dark'] .apply-page .apply-page-stepper__status,html[data-theme='dark'] .apply-page .apply-page-step__label,html[data-theme='dark'] .apply-page .application-form legend,html[data-theme='dark'] .apply-page .application-form label{color:#edf2ea}
+html[data-theme='dark'] .apply-page .page-hero{background:#0b100f;color:#edf2ea}
+html[data-theme='dark'] .apply-page .page-hero .hero-copy,html[data-theme='dark'] .apply-page .agreement-panel p,html[data-theme='dark'] .apply-page .agreement-panel__security-note{color:#b7c4bb}
+html[data-theme='dark'] .apply-page .application-form{background:rgba(237,242,234,.035);border-color:#34483f}
+html[data-theme='dark'] .apply-page .application-form fieldset,html[data-theme='dark'] .apply-page .agreement-panel__privacy-card{border-color:#34483f}
+html[data-theme='dark'] .apply-page .application-form input,html[data-theme='dark'] .apply-page .application-form textarea,html[data-theme='dark'] .apply-page .application-form select{background:rgba(237,242,234,.035);border-color:#34483f;color:#edf2ea}
+html[data-theme='dark'] .apply-page .agreement-panel{background:rgba(213,187,120,.09);border-color:rgba(213,187,120,.4);color:#edf2ea}
+html[data-theme='dark'] .apply-page .agreement-panel__privacy-card{background:rgba(237,242,234,.035)}
+html[data-theme='dark'] .apply-page .button-primary,html[data-theme='dark'] .apply-page .submit-button{background:#edf2ea;border-color:#edf2ea;color:#111816}
+html[data-theme='dark'] .apply-page .button-primary:hover,html[data-theme='dark'] .apply-page .button-primary:focus-visible,html[data-theme='dark'] .apply-page .submit-button:hover,html[data-theme='dark'] .apply-page .submit-button:focus-visible{background:#d5bb78;border-color:#d5bb78;color:#111816}
+html[data-theme='dark'] .apply-page .apply-page-step__marker{background:#111816;border-color:#d5bb78;color:#edf2ea}
+html[data-theme='dark'] .apply-page .apply-page-step.is-active .apply-page-step__marker,html[data-theme='dark'] .apply-page .apply-page-step.is-done .apply-page-step__marker{background:#edf2ea;border-color:#edf2ea;color:#111816}
+html[data-theme='dark'] .apply-page .apply-page-step__rail{background:#34483f}
+html[data-theme='dark'] .apply-page .site-footer{border-color:#34483f;color:#91a49a}
+html[data-theme='dark'] .apply-page a{color:#edf2ea}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -6879,21 +6965,24 @@ body:not(.home-page) .language-bar {
   min-width: 8px;
   margin: 0 clamp(4px, 1.2vw, 10px);
   border-radius: 999px;
-  background: var(--border);
+  background: #c7b8ae;
 }
 
 .apply-page-step__rail.is-done {
-  background: linear-gradient(90deg, var(--apply-primary), rgba(45, 95, 163, 0.45));
+  background: #4b1728;
 }
 
 .apply-page-step__rail.is-partial {
-  background: linear-gradient(
-    90deg,
-    var(--apply-primary) 0%,
-    rgba(45, 95, 163, 0.4) 28%,
-    var(--border) 28%,
-    var(--border) 100%
-  );
+  background: #c7b8ae;
+}
+
+/* Keep the desktop progress fill aligned with the mobile stepper states. */
+.apply-page-stepper-wrap:not(.apply-page-stepper-wrap--at-review) .apply-page-step:nth-child(1) .apply-page-step__rail.is-partial {
+  background: #c7b8ae;
+}
+
+.apply-page-stepper-wrap--at-review .apply-page-step:nth-child(2) .apply-page-step__rail.is-partial {
+  background: #c7b8ae;
 }
 
 @keyframes apply-stepper-fade-in {
@@ -6939,24 +7028,16 @@ body:not(.home-page) .language-bar {
     left: 12%;
     right: 12%;
     height: 2px;
-    background: linear-gradient(
-      90deg,
-      var(--apply-primary) 0%,
-      rgba(45, 95, 163, 0.4) 22%,
-      var(--border) 22%,
-      var(--border) 100%
-    );
+    background: #c7b8ae;
     z-index: 0;
   }
 
   .apply-page-stepper-wrap--at-review .apply-page-stepper::before {
-    background: linear-gradient(
-      90deg,
-      var(--apply-primary) 0%,
-      rgba(45, 95, 163, 0.4) 44%,
-      var(--border) 44%,
-      var(--border) 100%
-    );
+    background: linear-gradient(90deg, #4b1728 0 33.333%, #c7b8ae 33.333% 100%);
+  }
+
+  .payment-premium-page .apply-page-stepper::before {
+    background: linear-gradient(90deg, #4b1728 0 66.666%, #c7b8ae 66.666% 100%);
   }
 
   .apply-page-step {
@@ -8392,6 +8473,37 @@ body.phone-choice-open {
   padding: clamp(18px, 3.5vw, 22px);
 }
 
+.agreement-panel__details {
+  border-bottom: 1px solid rgba(15, 39, 68, 0.08);
+}
+
+.agreement-panel__details.is-collapsed .agreement-panel__body {
+  max-height: 142px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+}
+
+.agreement-panel__read-more {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 8px clamp(18px, 3.5vw, 22px) 12px;
+  border: 0;
+  background: transparent;
+  color: var(--westbridge-wine, #4b1728);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.agreement-panel__read-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.agreement-panel__read-more:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .agreement-panel__details .agreement-panel__body { transition: max-height .25s ease; }
+}
+
 .agreement-panel__section + .agreement-panel__section {
   margin-top: 18px;
   padding-top: 18px;
@@ -8583,25 +8695,39 @@ body.phone-choice-open {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   line-height: 1.3;
+  text-align: center;
+}
+
+.agreement-panel__payment-method-note {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 12px auto 0;
+  max-width: 620px;
+  text-align: center;
 }
 
 .agreement-panel__payment-method-logo {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
+  width: min(100%, 300px);
+  margin-inline: auto;
+  max-width: 100%;
 }
 
 .agreement-panel__payment-method-logo img {
   display: block;
-  width: 56px;
-  height: 56px;
-  object-fit: cover;
+  width: min(95%, 285px);
+  height: 126px;
+  margin-inline: auto;
+  object-fit: fill;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(30, 199, 119, 0.18);
 }
 
 [dir="rtl"] .agreement-panel__payment-method-logo {
-  justify-content: flex-end;
+  justify-content: center;
 }
 
 [dir="rtl"] .agreement-panel__header,
@@ -9284,3 +9410,924 @@ body.phone-choice-open {
     align-items: center;
   }
 }
+
+/* Mobile form layout and application review/payment steps */
+.apply-page .site-header .header-inner {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.apply-page #application-submit-button {
+  margin-top: 40px !important;
+}
+
+.apply-page .agreement-panel__payment-method-logo img {
+  height: 110px !important;
+  object-fit: fill !important;
+  width: min(100%, 340px) !important;
+}
+
+.hero.legacy-hero {
+  background: #4b1728 url('/westbridge-hero-poster.webp') center / cover no-repeat !important;
+}
+
+@media (max-width: 719px) {
+  .apply-page .site-header .header-inner {
+    gap: 12px;
+  }
+
+  .apply-page .container.narrow {
+    max-width: none;
+    width: calc(100% - 32px);
+  }
+
+  .apply-page .application-form,
+  .apply-page .application-form fieldset,
+  .apply-page .application-form label,
+  .apply-page .agreement-panel,
+  .apply-page .agreement-panel__confirm {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .apply-page .application-form input:not([type="checkbox"]),
+  .apply-page .application-form select,
+  .apply-page .application-form textarea {
+    font-size: 16px;
+    max-width: 100%;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .apply-page .application-form legend {
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .apply-page .agreement-panel__label,
+  .apply-page .checkbox-label {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    line-height: 1.55;
+  }
+}
+
+@media (max-width: 359px) {
+  .apply-page .site-header .header-inner { gap: 8px; }
+}
+
+.review-main,.payment-next-main{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(48px,8vw,88px)}
+.application-edit-guidance{background:rgba(165,138,78,.12);border:1px solid rgba(165,138,78,.3);border-radius:12px;color:#4b1728;line-height:1.6;margin:18px 0 0;padding:14px 16px}
+.review-intro,.payment-next-card{margin:0 auto 28px;max-width:820px}
+.review-intro{text-align:center}
+.review-intro>p:last-child{margin-inline:auto}
+.review-intro h1,.payment-next-card h1{color:#4b1728;font-family:'Playfair Display',serif;font-size:clamp(2.5rem,7vw,4.6rem);font-weight:500;letter-spacing:-.05em;line-height:1;margin:10px 0 16px}
+.review-intro>p:last-child,.payment-next-lead,.payment-next-note{color:#5f514d;font-size:clamp(1rem,2vw,1.12rem);line-height:1.7;margin:0;max-width:680px}
+.application-review{display:grid;gap:16px;margin:0 auto;max-width:820px}
+.application-review-section,.payment-next-card{background:rgba(255,255,255,.44);border:1px solid rgba(75,23,40,.12);border-radius:16px;padding:clamp(18px,4vw,28px)}
+.application-review-section__header{align-items:center;display:flex;gap:16px;justify-content:space-between;margin-bottom:14px}
+.application-review-section h2{color:#4b1728;font-size:1.1rem;margin:0}
+.application-review-section dl{margin:0}
+.application-review-row{border-top:1px solid rgba(75,23,40,.1);display:grid;gap:5px 18px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:12px 0}
+.application-review-row:first-child{border-top:0;padding-top:0}
+.application-review-row dt{color:#776964;font-size:13px;font-weight:600}
+.application-review-row dd{color:#382b2d;font-size:15px;line-height:1.55;margin:0;overflow-wrap:anywhere;white-space:pre-wrap}
+.application-review-row--empty dd{color:#776964;font-style:italic;grid-column:1 / -1}
+.review-edit-button{align-items:center;border:1px solid rgba(75,23,40,.2);border-radius:999px;color:#4b1728;display:inline-flex;flex:0 0 auto;font-size:13px;font-weight:600;gap:6px;justify-content:center;min-height:40px;padding:0 12px;text-decoration:none;width:max-content}
+.review-edit-button:hover{background:rgba(75,23,40,.06)}
+.review-edit-button svg{display:block;height:16px;width:16px}
+.review-application-page .back-button{min-height:44px}
+.review-edit-button:focus-visible,.review-application-page .back-button:focus-visible{outline:3px solid rgba(165,138,78,.55);outline-offset:3px}
+.review-submit-form{background:transparent;border:0;box-shadow:none;margin:64px auto 0;max-width:820px;padding:0}
+.review-submit-form .submit-button{min-height:52px;width:min(100%,420px)}
+.review-message{background:rgba(255,255,255,.5);border:1px solid rgba(75,23,40,.15);border-radius:12px;color:#4b1728;margin:20px auto;max-width:820px;padding:16px}
+.review-message a{color:#4b1728;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.payment-next-card{margin-bottom:0;padding:clamp(24px,6vw,52px)}
+.payment-next-card .section-label{color:#927344;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.payment-next-note{border-left:3px solid #a58a4e;margin:26px 0 0;padding:3px 0 3px 16px}
+.payment-next-id{background:rgba(165,138,78,.1);border-radius:8px;color:#4b1728;font-size:14px;font-weight:700;margin-top:22px;padding:12px 14px}
+@media(max-width:600px){.review-main,.payment-next-main{padding-inline:16px}.application-review-row{grid-template-columns:1fr;gap:4px}.application-review-section__header{align-items:center;flex-direction:row}.review-edit-button{min-width:44px;width:44px}.review-submit-form .submit-button{width:100%}.payment-next-card .button{align-items:center;justify-content:center;max-width:100%;text-align:center}}
+
+/* Keep the application and review flow on the Westbridge home-page palette. */
+.apply-page {
+  --westbridge-wine: #4b1728;
+  --westbridge-cream: #f0e9e1;
+  --westbridge-paper: #f3eee6;
+  --westbridge-sand: #e9dfd2;
+  --westbridge-gold: #a58a4e;
+  --westbridge-copy: #766a66;
+  --westbridge-border: #d9cbc0;
+  background: var(--westbridge-cream) !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .site-header,
+.apply-page .apply-page-stepper-wrap,
+.apply-page .site-footer {
+  background: transparent !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .back-button {
+  background: var(--westbridge-paper) !important;
+  border-color: var(--westbridge-border) !important;
+  box-shadow: 0 3px 12px rgba(75, 23, 40, .08) !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .back-button-icon { color: var(--westbridge-gold) !important; }
+
+.apply-page .page-hero {
+  background: var(--westbridge-wine) !important;
+  color: var(--westbridge-paper) !important;
+}
+
+.apply-page .page-hero h1,
+.apply-page .page-hero .kicker { color: var(--westbridge-paper) !important; }
+
+.apply-page .page-hero .kicker { color: var(--westbridge-gold) !important; }
+
+.apply-page .page-hero .hero-copy { color: #ddcbc5 !important; }
+
+.apply-page .apply-page-stepper__status,
+.apply-page .apply-page-step__label { color: var(--westbridge-wine) !important; }
+
+.apply-page .apply-page-step__marker {
+  background: var(--westbridge-sand) !important;
+  border-color: var(--westbridge-gold) !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .apply-page-step.is-active .apply-page-step__marker,
+.apply-page .apply-page-step.is-done .apply-page-step__marker {
+  background: var(--westbridge-wine) !important;
+  border-color: var(--westbridge-wine) !important;
+  color: var(--westbridge-paper) !important;
+}
+
+.apply-page .apply-page-step__rail { background: var(--westbridge-border) !important; }
+.apply-page .apply-page-step__rail.is-done { background: var(--westbridge-wine) !important; }
+.apply-page .apply-page-stepper-wrap:not(.apply-page-stepper-wrap--at-review) .apply-page-step:nth-child(1) .apply-page-step__rail.is-partial {
+  background: linear-gradient(90deg, var(--westbridge-wine) 0%, rgba(75, 23, 40, .55) 22%, var(--westbridge-border) 22%, var(--westbridge-border) 100%) !important;
+}
+.apply-page .apply-page-stepper-wrap--at-review .apply-page-step:nth-child(2) .apply-page-step__rail.is-partial {
+  background: linear-gradient(90deg, var(--westbridge-wine) 0%, rgba(75, 23, 40, .55) 44%, var(--westbridge-border) 44%, var(--westbridge-border) 100%) !important;
+}
+
+.apply-page .application-form {
+  background: rgba(243, 238, 230, .86) !important;
+  border-color: var(--westbridge-border) !important;
+  box-shadow: 0 12px 32px rgba(75, 23, 40, .06) !important;
+}
+
+.apply-page .form-section { background: var(--westbridge-cream) !important; }
+.apply-page .application-form fieldset:not(.final-step-fieldset) {
+  background: rgba(255, 255, 255, .16) !important;
+  border-color: var(--westbridge-border) !important;
+  box-shadow: none !important;
+  color: var(--westbridge-wine) !important;
+}
+.apply-page .application-form legend,
+.apply-page .application-form label,
+.apply-page .agreement-panel__section-title,
+.apply-page .agreement-panel__privacy-title { color: var(--westbridge-wine) !important; }
+
+.apply-page .application-form input:not([type="checkbox"]),
+.apply-page .application-form select,
+.apply-page .application-form textarea {
+  background: rgba(255, 255, 255, .78) !important;
+  border-color: var(--westbridge-border) !important;
+  color: var(--westbridge-wine) !important;
+  box-shadow: inset 0 1px 2px rgba(75, 23, 40, .035) !important;
+}
+
+.apply-page .application-form input::placeholder,
+.apply-page .application-form textarea::placeholder { color: #897c75 !important; }
+
+.apply-page .application-form input:focus,
+.apply-page .application-form select:focus,
+.apply-page .application-form textarea:focus {
+  border-color: var(--westbridge-gold) !important;
+  box-shadow: 0 0 0 3px rgba(165, 138, 78, .18) !important;
+  outline: none !important;
+}
+
+.apply-page .application-form input[type="checkbox"] { accent-color: var(--westbridge-wine) !important; }
+.apply-page .application-form label > span { color: var(--westbridge-wine) !important; }
+.apply-page .application-form .form-status { color: var(--westbridge-copy) !important; }
+.apply-page .application-form .form-status.is-success { color: var(--westbridge-wine) !important; }
+.apply-page .application-form .form-status.is-error { color: #a33d48 !important; }
+
+.apply-page .agreement-panel {
+  background: linear-gradient(180deg, #f7f2eb 0%, var(--westbridge-sand) 100%) !important;
+  border-color: rgba(75, 23, 40, .14) !important;
+  box-shadow: 0 8px 24px rgba(75, 23, 40, .06) !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .agreement-panel__header,
+.apply-page .agreement-panel__confirm { background: rgba(75, 23, 40, .025) !important; }
+.apply-page .agreement-panel__section + .agreement-panel__section,
+.apply-page .agreement-panel__privacy-header,
+.apply-page .agreement-panel__security-note,
+.apply-page .agreement-panel__payment-method { border-color: rgba(75, 23, 40, .12) !important; }
+.apply-page .agreement-panel__icon,
+.apply-page .agreement-panel__security-icon { background: rgba(165, 138, 78, .14) !important; border-color: rgba(165, 138, 78, .28) !important; color: #80662f !important; }
+.apply-page .agreement-panel__title,
+.apply-page .agreement-panel__payment-method-title { color: var(--westbridge-wine) !important; }
+.apply-page .agreement-panel p,
+.apply-page .agreement-panel__label-text--consent,
+.apply-page .agreement-panel__security-note,
+.apply-page .agreement-panel__section p,
+.apply-page .agreement-panel__payment-method-note { color: var(--westbridge-copy) !important; }
+.apply-page .agreement-panel__privacy-card { background: rgba(255, 255, 255, .58) !important; border-color: var(--westbridge-border) !important; }
+.apply-page .agreement-panel__privacy-link,
+.apply-page .privacy-notice-link { color: var(--westbridge-wine) !important; }
+
+.apply-page .button-primary,
+.apply-page .submit-button,
+.apply-page .continue-button {
+  background: var(--westbridge-wine) !important;
+  border-color: var(--westbridge-wine) !important;
+  box-shadow: 0 8px 20px rgba(75, 23, 40, .16) !important;
+  color: var(--westbridge-paper) !important;
+}
+
+.apply-page .button-primary:hover,
+.apply-page .button-primary:focus-visible,
+.apply-page .submit-button:hover,
+.apply-page .submit-button:focus-visible,
+.apply-page .continue-button:hover,
+.apply-page .continue-button:focus-visible {
+  background: #633044 !important;
+  border-color: #633044 !important;
+  color: #fff7e8 !important;
+}
+
+.apply-page .application-edit-guidance,
+.apply-page .review-message,
+.apply-page .payment-next-id {
+  background: rgba(165, 138, 78, .1) !important;
+  border-color: rgba(165, 138, 78, .3) !important;
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .review-intro h1,
+.apply-page .payment-next-card h1,
+.apply-page .application-review-section h2 { color: var(--westbridge-wine) !important; }
+
+.apply-page .review-intro > p:last-child,
+.apply-page .payment-next-lead,
+.apply-page .payment-next-note,
+.apply-page .application-review-row dt { color: var(--westbridge-copy) !important; }
+
+.apply-page .application-review-section,
+.apply-page .payment-next-card {
+  background: rgba(243, 238, 230, .9) !important;
+  border-color: rgba(75, 23, 40, .14) !important;
+  box-shadow: 0 8px 24px rgba(75, 23, 40, .055) !important;
+}
+
+.apply-page .application-review-row { border-color: rgba(75, 23, 40, .12) !important; }
+.apply-page .application-review-row dd { color: var(--westbridge-wine) !important; }
+.apply-page .review-edit-button { background: var(--westbridge-paper) !important; border-color: rgba(75, 23, 40, .2) !important; color: var(--westbridge-wine) !important; }
+.apply-page .review-edit-button:hover { background: var(--westbridge-sand) !important; }
+.apply-page .payment-next-note { border-color: var(--westbridge-gold) !important; }
+.apply-page .site-footer { border-color: var(--westbridge-border) !important; color: #897c75 !important; }
+.apply-page a { color: var(--westbridge-wine); }
+
+html[data-theme='dark'] .apply-page,
+html[data-theme='dark'] .apply-page .site-header,
+html[data-theme='dark'] .apply-page .apply-page-stepper-wrap,
+html[data-theme='dark'] .apply-page .site-footer { background: var(--westbridge-cream) !important; color: var(--westbridge-wine) !important; }
+
+/* Use a softer welcome panel for the application heading. */
+.apply-page .page-hero {
+  background: var(--westbridge-sand) !important;
+  border-bottom: 1px solid var(--westbridge-border);
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .page-hero h1 {
+  color: var(--westbridge-wine) !important;
+}
+
+.apply-page .page-hero .hero-copy {
+  color: var(--westbridge-copy) !important;
+  text-shadow: none;
+}
+
+/* Mobile polish for the home, application, and review flows. */
+@media (max-width: 719px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .site-header {
+    min-height: 0;
+    padding: 14px 16px;
+  }
+
+  .site-header .brand-mark {
+    height: auto;
+    max-width: 52vw;
+    width: 144px;
+  }
+
+  .hero.legacy-hero {
+    min-height: 560px;
+    padding: 34px 18px 42px;
+  }
+
+  .hero.legacy-hero .hero-copy {
+    max-width: 100%;
+    padding: 0;
+    transform: none;
+  }
+
+  .hero.legacy-hero h1 {
+    font-size: clamp(2.9rem, 14vw, 4.4rem);
+    line-height: 1;
+    margin: 12px auto 22px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero.legacy-hero .hero-intro,
+  .hero.legacy-hero .hero-detail {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+
+  .market-dropdown-hero {
+    margin-top: -24px;
+    width: calc(100% - 32px);
+  }
+
+  .market-dropdown-hero .market-toggle {
+    max-width: 100%;
+    padding: 14px 16px;
+  }
+
+  .brand-phrases,
+  .services-section,
+  .why-westbridge,
+  .rental-process,
+  .application-fee-section,
+  .applicant-feedback,
+  .rental-faq,
+  .share-experience,
+  .contact-info {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .services-grid,
+  .why-westbridge-grid,
+  .rental-process-steps,
+  .application-fee-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid article,
+  .why-westbridge-grid li,
+  .rental-process-steps article,
+  .application-fee-grid article,
+  .testimonials-grid figure {
+    border-right: 0;
+    min-height: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .contact-info {
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .contact-info-links,
+  .contact-info-links a {
+    width: 100%;
+  }
+
+  .floating-apply {
+    bottom: max(14px, env(safe-area-inset-bottom));
+    left: 16px;
+    max-width: calc(100vw - 32px);
+    right: 16px;
+    width: auto;
+  }
+
+  .apply-page .site-header .header-inner {
+    min-height: 48px;
+    padding: 0;
+  }
+
+  .apply-page .back-button {
+    min-height: 44px;
+  }
+
+  .apply-page-stepper-wrap {
+    padding: 14px 12px 12px;
+  }
+
+  .apply-page-stepper {
+    width: 100%;
+  }
+
+  .apply-page-step__label {
+    font-size: 10px;
+    max-width: 4.8rem;
+    overflow-wrap: anywhere;
+  }
+
+  .apply-page .page-hero {
+    padding: 28px 16px 24px !important;
+  }
+
+  .apply-page .page-hero h1,
+  .review-intro h1,
+  .payment-next-card h1 {
+    font-size: clamp(2.25rem, 12vw, 3.5rem);
+    line-height: 1.02;
+  }
+
+  .apply-page .container.narrow,
+  .review-main .container.narrow {
+    width: calc(100% - 32px);
+  }
+
+  .apply-page .application-form {
+    border-radius: 14px;
+    padding: 20px 16px;
+  }
+
+  .apply-page .application-form fieldset {
+    padding: 22px 0 6px;
+  }
+
+  .apply-page .application-form legend {
+    font-size: 1.05rem;
+  }
+
+  .apply-page .application-form label {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .apply-page .agreement-panel {
+    border-radius: 12px;
+    padding: 18px 14px;
+  }
+
+  .apply-page .agreement-panel__header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .apply-page .agreement-panel__title {
+    font-size: 1.15rem;
+  }
+
+  .apply-page .agreement-panel__payment-method-logo img {
+    height: 110px !important;
+    max-width: 100%;
+  }
+
+  .apply-page #application-submit-button,
+  .review-submit-form .submit-button {
+    min-height: 52px;
+    width: 100%;
+  }
+
+  .review-main,
+  .payment-next-main {
+    padding-bottom: 64px;
+    padding-top: 28px;
+  }
+
+  .review-intro {
+    margin-bottom: 22px;
+  }
+
+  .review-intro > p:last-child,
+  .payment-next-lead,
+  .payment-next-note {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .application-review {
+    gap: 12px;
+  }
+
+  .application-review-section,
+  .payment-next-card {
+    border-radius: 14px;
+    padding: 18px 16px;
+  }
+
+  .application-review-section__header {
+    gap: 12px;
+  }
+
+  .application-review-section h2 {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+
+  .application-review-row {
+    gap: 4px;
+    grid-template-columns: 1fr;
+    padding: 11px 0;
+  }
+
+  .application-review-row dt {
+    font-size: 12px;
+  }
+
+  .application-review-row dd {
+    font-size: 15px;
+  }
+
+  .review-submit-form {
+    margin-top: 36px;
+  }
+}
+
+@media (max-width: 380px) {
+  .apply-page-step__label {
+    font-size: 9px;
+    max-width: 4.2rem;
+  }
+
+  .apply-page .application-form,
+  .apply-page .agreement-panel,
+  .application-review-section,
+  .payment-next-card {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+/* Logo-only transition used throughout the application flow. */
+#application-loading-screen {
+  align-items: center;
+  background: #f0e9e1;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  opacity: 1;
+  position: fixed;
+  transition: none;
+  visibility: visible;
+  z-index: 9999;
+}
+
+#application-loading-screen img {
+  display: block;
+  height: auto;
+  max-width: 72vw;
+  width: 240px;
+}
+
+#application-loading-screen.is-hidden {
+  display: none;
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* Payment has no header button, so reserve the same top space as Apply and Review. */
+.payment-premium.apply-page .pp-stepper-wrap {
+  margin-top: calc(82px + clamp(10px, 2.4vw, 14px));
+}
+
+@media (max-width: 719px) {
+  .payment-premium.apply-page .pp-stepper-wrap {
+    margin-top: 84px;
+  }
+}
+
+.payment-premium-page .pp-chime-payment-block:nth-child(2),
+.payment-premium-page .pp-chime-instructions,
+.payment-premium-page .pp-chime-signup {
+  display: none !important;
+}
+
+.payment-premium-page .pp-card__icon--chime {
+  align-items: center;
+  display: flex;
+  font-size: 28px;
+  justify-content: center;
+}
+
+.payment-premium-page .pp-card__icon--chime span {
+  color: #4b1728;
+  font-weight: 800;
+}
+
+/* Restored payment-center presentation. */
+.payment-premium-page {
+  background:
+    radial-gradient(circle at 50% -10%, rgba(75, 23, 40, .08), transparent 42%),
+    linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 58%, #e9dfd2 100%) !important;
+}
+
+.payment-premium-main {
+  margin: 0 auto;
+  max-width: 860px;
+  padding: clamp(42px, 7vw, 82px) 20px 88px;
+}
+
+.payment-premium-hero {
+  margin: 0 auto 30px;
+  max-width: 760px;
+  text-align: center;
+}
+
+.payment-premium-hero h1 {
+  color: #4b1728;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 7vw, 5.4rem);
+  font-weight: 500;
+  letter-spacing: -.055em;
+  line-height: .98;
+  margin: 12px 0 20px;
+}
+
+.payment-premium-hero > p:not(.section-label) {
+  color: #655854;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+.payment-premium-summary {
+  background: rgba(255,255,255,.58);
+  border: 1px solid rgba(75,23,40,.12);
+  border-radius: 16px;
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 28px auto 0;
+  max-width: 560px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.payment-premium-summary > div {
+  background: rgba(255,255,255,.35);
+  padding: 16px 18px;
+}
+
+.payment-premium-summary span,
+.payment-method-card__eyebrow {
+  color: #927344;
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.payment-premium-summary strong {
+  color: #4b1728;
+  display: block;
+  font-size: 14px;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+
+.payment-premium-methods {
+  display: grid;
+  gap: 20px;
+}
+
+.payment-method-card,
+.payment-confirmation-card {
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(75,23,40,.13);
+  border-radius: 18px;
+  box-shadow: 0 16px 38px rgba(75,23,40,.08);
+  padding: clamp(22px, 4vw, 32px);
+}
+
+.payment-method-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.payment-method-card::before {
+  background: linear-gradient(135deg, rgba(165,138,78,.32), transparent 45%, rgba(75,23,40,.12));
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.payment-method-card > * { position: relative; }
+
+.payment-method-card__header {
+  align-items: flex-start;
+  display: flex;
+  gap: 16px;
+}
+
+.payment-method-card__icon {
+  align-items: center;
+  background: #4b1728;
+  border-radius: 15px;
+  color: #f3eee6;
+  display: flex;
+  flex: 0 0 56px;
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  height: 56px;
+  justify-content: center;
+}
+
+.payment-method-card__icon--card {
+  background: #eadfcf;
+  color: #4b1728;
+  font-family: inherit;
+  font-size: 24px;
+}
+
+.payment-method-card h2,
+.payment-confirmation-card h2 {
+  color: #4b1728;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  margin: 5px 0 8px;
+}
+
+.payment-method-card__header p:last-child,
+.payment-card-copy,
+.payment-confirmation-card > p:not(.section-label) {
+  color: #766a66;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.payment-method-card__banner {
+  border-radius: 14px;
+  height: 180px;
+  margin: 26px 0 20px;
+  overflow: hidden;
+}
+
+.payment-method-card__banner img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  width: 100%;
+}
+
+.payment-method-card__notice {
+  align-items: flex-start;
+  background: rgba(165,138,78,.12);
+  border: 1px solid rgba(165,138,78,.3);
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 14px 16px;
+}
+
+.payment-method-card__notice > span {
+  align-items: center;
+  background: #a58a4e;
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  flex: 0 0 22px;
+  font-weight: 800;
+  height: 22px;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.payment-method-card__notice p { color: #4b1728; font-size: 13px; line-height: 1.55; margin: 0; }
+
+.payment-steps { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.payment-steps li { align-items: start; display: grid; gap: 12px; grid-template-columns: 28px 1fr; }
+.payment-steps li > span { align-items: center; background: #f0e9e1; border: 1px solid #d9cbc0; border-radius: 50%; color: #4b1728; display: flex; font-size: 12px; font-weight: 700; height: 28px; justify-content: center; width: 28px; }
+.payment-steps p { color: #5f514d; font-size: 14px; line-height: 1.5; margin: 3px 0 0; }
+
+.payment-method-card--disabled { opacity: .82; }
+.payment-method-card--disabled::before { background: linear-gradient(135deg, rgba(117,106,102,.12), transparent 50%); }
+.payment-card-brands { background: #f0e9e1; border: 1px solid #d9cbc0; border-radius: 12px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 24px 0 18px; padding: 16px 12px; }
+.payment-card-brands span { background: #f7f2eb; border: 1px solid #d9cbc0; border-radius: 7px; color: #776964; font-size: 11px; font-weight: 800; letter-spacing: .04em; padding: 8px 11px; }
+.payment-card-status { background: #4b1728; border-radius: 999px; color: #f3eee6; display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em; margin: 0 auto 18px; max-width: max-content; padding: 10px 16px; text-transform: uppercase; }
+.payment-card-copy { border-top: 1px solid #d9cbc0; padding-top: 16px; }
+
+.payment-confirmation-card { margin-top: 20px; }
+.payment-confirmation-card h2 { margin-top: 8px; }
+.payment-confirmation-card__footer { align-items: center; border-top: 1px solid #d9cbc0; color: #4b1728; display: flex; font-size: 13px; gap: 10px; line-height: 1.5; margin-top: 22px; padding-top: 18px; }
+.payment-confirmation-card__check { align-items: center; background: #4b1728; border-radius: 50%; color: #f3eee6; display: inline-flex; flex: 0 0 24px; font-weight: 800; height: 24px; justify-content: center; width: 24px; }
+.payment-return-link { display: flex; justify-content: center; margin: 28px auto 0; max-width: 330px; }
+
+@media (max-width: 600px) {
+  .payment-premium-main { padding-left: 16px; padding-right: 16px; }
+  .payment-premium-summary { grid-template-columns: 1fr; }
+  .payment-method-card, .payment-confirmation-card { border-radius: 14px; padding: 20px 16px; }
+  .payment-method-card__header { gap: 12px; }
+  .payment-method-card__icon { flex-basis: 48px; height: 48px; }
+  .payment-method-card__banner { height: 150px; }
+}
+
+/* Confirmation page companion to the restored payment-center presentation. */
+.confirmation-premium-page {
+  background:
+    radial-gradient(circle at 50% -10%, rgba(75, 23, 40, .08), transparent 42%),
+    linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 58%, #e9dfd2 100%) !important;
+}
+
+.confirmation-premium-page .apply-page-stepper::before {
+  background: #4b1728;
+}
+
+.confirmation-premium-main {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: clamp(42px, 7vw, 82px) 20px 88px;
+}
+
+.confirmation-premium-hero {
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.confirmation-success-mark {
+  align-items: center;
+  background: #4b1728;
+  border: 7px solid #eadfcf;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #a58a4e, 0 12px 26px rgba(75,23,40,.14);
+  color: #f3eee6;
+  display: flex;
+  font-size: 28px;
+  font-weight: 800;
+  height: 70px;
+  justify-content: center;
+  margin: 0 auto 20px;
+  width: 70px;
+}
+
+.confirmation-premium-hero h1 {
+  color: #4b1728;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  font-weight: 500;
+  letter-spacing: -.055em;
+  line-height: .98;
+  margin: 12px 0 20px;
+}
+
+.confirmation-premium-hero > p:last-child {
+  color: #655854;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 610px;
+}
+
+.confirmation-premium-card,
+.confirmation-premium-note {
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(75,23,40,.13);
+  border-radius: 18px;
+  box-shadow: 0 16px 38px rgba(75,23,40,.08);
+  padding: clamp(22px, 4vw, 32px);
+}
+
+.confirmation-premium-card__topline { align-items: center; display: flex; gap: 12px; justify-content: space-between; }
+.confirmation-premium-card__eyebrow { color: #927344; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+.confirmation-premium-card__status { background: rgba(75,23,40,.08); border: 1px solid rgba(75,23,40,.15); border-radius: 999px; color: #4b1728; font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 8px 12px; text-transform: uppercase; }
+.confirmation-premium-card > p { color: #766a66; line-height: 1.65; margin: 18px 0 0; }
+.confirmation-premium-id { background: #f0e9e1; border: 1px solid #d9cbc0; border-radius: 12px; margin-top: 22px; padding: 15px 16px; }
+.confirmation-premium-id span { color: #927344; display: block; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+.confirmation-premium-id strong { color: #4b1728; display: block; font-size: 15px; margin-top: 5px; overflow-wrap: anywhere; }
+.confirmation-premium-next { align-items: flex-start; border-top: 1px solid #d9cbc0; display: flex; gap: 14px; margin-top: 26px; padding-top: 22px; }
+.confirmation-premium-next__icon { align-items: center; background: #4b1728; border-radius: 50%; color: #f3eee6; display: inline-flex; flex: 0 0 30px; font-size: 18px; height: 30px; justify-content: center; }
+.confirmation-premium-next h2 { color: #4b1728; font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 500; margin: 1px 0 6px; }
+.confirmation-premium-next p { color: #766a66; line-height: 1.6; margin: 0; }
+.confirmation-premium-note { margin-top: 20px; }
+.confirmation-premium-note p:last-child { color: #5f514d; line-height: 1.6; margin: 8px 0 0; }
+.confirmation-return-link { display: flex; justify-content: center; margin: 28px auto 0; max-width: 330px; }
+
+@media (max-width: 600px) {
+  .confirmation-premium-main { padding-left: 16px; padding-right: 16px; }
+  .confirmation-premium-card, .confirmation-premium-note { border-radius: 14px; padding: 20px 16px; }
+  .confirmation-premium-card__topline { align-items: flex-start; flex-direction: column; }
+}
+

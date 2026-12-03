@@ -3,28 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Payment verification received for Property Management Group private rental application review.">
-  <title>Verification Received | Property Management Group</title>
-  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="image/logo.png" type="image/png" sizes="512x512">
-  <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Property Management Group">
-  <meta property="og:title" content="Verification Received | Property Management Group">
-  <meta property="og:description" content="Payment verification received for Property Management Group private rental application review.">
-  <meta property="og:image" content="https://privatepromanagement.com/image/og-share.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Verification Received | Property Management Group">
-  <meta name="twitter:description" content="Payment verification received for Property Management Group private rental application review.">
-  <meta name="twitter:image" content="https://privatepromanagement.com/image/og-share.png">
+  <meta name="description" content="Payment confirmation received for your Westbridge Properties rental application.">
+  <title>Payment Confirmation | Westbridge Properties</title>
+  <link rel="icon" href="/westbridge-logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="style.css">
+  <style>
+    body.westbridge-thankyou-page {
+      background: linear-gradient(180deg, #f7f2eb 0%, #f0e9e1 58%, #e9dfd2 100%) !important;
+      color: #4b1728;
+    }
+    .westbridge-thankyou-page .site-header {
+      background: rgba(247, 242, 235, .94) !important;
+      border-bottom: 1px solid #d9cbc0;
+    }
+    .westbridge-thankyou-page .back-button {
+      color: #4b1728;
+      border-color: #d9cbc0;
+      background: rgba(255,255,255,.74);
+    }
+    .westbridge-thankyou-page .payment-confirmation-section {
+      padding-top: clamp(38px, 7vw, 74px);
+    }
+    .westbridge-thankyou-page .success-message {
+      background: rgba(255,255,255,.78);
+      border: 1px solid #d9cbc0;
+      box-shadow: 0 18px 42px rgba(75,23,40,.10);
+    }
+    .westbridge-thankyou-page .success-icon {
+      background: rgba(165,138,78,.14);
+      box-shadow: 0 8px 24px rgba(165,138,78,.22);
+    }
+    .westbridge-thankyou-page .success-icon svg { color: #a58a4e; }
+    .westbridge-thankyou-page .success-message h1 { color: #4b1728; }
+    .westbridge-thankyou-page .success-message p { color: #766a66; }
+    .westbridge-thankyou-page .application-id {
+      color: #4b1728;
+      background: #f7f2eb;
+      border-color: #d9cbc0;
+    }
+    .westbridge-thankyou-page .thankyou-amount-line { color: #927344; }
+    .westbridge-thankyou-page .submit-button.button-primary {
+      background: #4b1728 !important;
+      color: #f7f2eb !important;
+      border-color: #4b1728 !important;
+      box-shadow: 0 8px 22px rgba(75,23,40,.18) !important;
+    }
+    .westbridge-thankyou-page .submit-button.button-secondary {
+      background: transparent !important;
+      color: #4b1728 !important;
+      border-color: #a58a4e !important;
+      box-shadow: none !important;
+    }
+  </style>
 </head>
-<body class="simple-flow-page">
+<body class="simple-flow-page westbridge-thankyou-page">
   <header class="site-header back-nav">
     <div class="container header-inner">
-      <a href="index.html" class="back-button" id="thankyouBackButton" aria-label="Back to home">
+      <a href="index.html" class="back-button" id="thankyouBackButton" aria-label="Back to Westbridge Properties">
         <span class="back-button-icon" aria-hidden="true">←</span>
         <span>Back</span>
       </a>
@@ -40,43 +76,36 @@
             <path d="M22 4 12 14.01 7 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </div>
-        <h1>Verification Received</h1>
-        <p>Your payment proof has been received and is pending verification. This confirms submission of payment evidence and does not confirm cleared funds.</p>
+        <h1>Payment Confirmation Received</h1>
+        <p>Your payment confirmation has been received and is pending review. This confirms submission of payment evidence and does not confirm cleared funds.</p>
         <div class="application-id" id="thankyouReceiptBlock" hidden>
           <strong>Receipt number:</strong>
           <span id="thankyouReceiptNumber">—</span>
         </div>
         <p id="thankyouAmountLine" class="thankyou-amount-line" hidden></p>
-        <aside class="delivery-notice" role="note" aria-label="Receipt email delivery">
-          <p class="delivery-notice__title">Heads up about your receipt email</p>
-          <p>After your payment is verified, we will email a link to your official receipt. Delivery usually takes a few minutes.</p>
-          <p>If you do not see it, check your <strong>Spam</strong> or <strong>Promotions</strong> folder and mark the message as <strong>Not spam</strong> so future updates reach your inbox.</p>
-          <p>You do not need to wait for email — use <strong>View / Print Receipt</strong> below anytime. You can also call <a href="tel:+15132893460">513 289 3460</a> if you need help.</p>
-        </aside>
         <div class="submit-section thankyou-actions">
           <a class="button button-primary submit-button" id="viewReceiptLink" href="receipt.html" hidden>View / Print Receipt</a>
-          <a class="button button-secondary submit-button" id="returnHomeLink" href="index.html">Return Home</a>
+          <a class="button button-secondary submit-button" id="returnHomeLink" href="index.html">Return to Westbridge Properties</a>
         </div>
       </div>
     </div>
   </main>
 
-  <script src="i18n-extensions.js"></script>
-  <script src="i18n-apply-form.js"></script>
-  <script src="script.js"></script>
-  <script src="js/supabase-config.js"></script>
-  <script src="js/supabase-api.js"></script>
+  <script src="/apply-scripts/js/supabase-config.js"></script>
+  <script src="/apply-scripts/js/supabase-api.js"></script>
   <script>
     (function () {
       const params = new URLSearchParams(window.location.search);
       const receiptFromUrl = params.get('receipt');
       const proofTokenFromUrl = params.get('token');
+      const applicationId = params.get('applicationId') ||
+        window.sessionStorage.getItem('latestApplicationId') ||
+        window.localStorage.getItem('latestApplicationId') || '';
       const language = (params.get('lang') ||
         window.sessionStorage.getItem('latestApplicationLanguage') ||
         window.localStorage.getItem('latestApplicationLanguage') ||
         window.localStorage.getItem('site-language') ||
-        document.documentElement.lang ||
-        'en').toLowerCase().split('-')[0];
+        document.documentElement.lang || 'en').toLowerCase().split('-')[0];
       const supportedLanguage = ['en', 'es', 'zh', 'fr', 'ar'].includes(language) ? language : 'en';
       const returnHomeLink = document.getElementById('returnHomeLink');
       const viewReceiptLink = document.getElementById('viewReceiptLink');
@@ -94,19 +123,18 @@
       window.sessionStorage.setItem('latestApplicationLanguage', supportedLanguage);
       window.localStorage.setItem('latestApplicationLanguage', supportedLanguage);
       window.localStorage.setItem('site-language', supportedLanguage);
+      if (applicationId) {
+        window.sessionStorage.setItem('latestApplicationId', applicationId);
+        window.localStorage.setItem('latestApplicationId', applicationId);
+      }
 
       const homeHref = homeTargets[supportedLanguage] || homeTargets.en;
-      if (returnHomeLink) {
-        returnHomeLink.href = homeHref;
-      }
+      if (returnHomeLink) returnHomeLink.href = homeHref;
       const thankyouBackButton = document.getElementById('thankyouBackButton');
-      if (thankyouBackButton) {
-        thankyouBackButton.href = homeHref;
-      }
+      if (thankyouBackButton) thankyouBackButton.href = homeHref;
 
       let receiptNumber = receiptFromUrl || '';
       let proofToken = proofTokenFromUrl || '';
-
       if (!receiptNumber || !proofToken) {
         try {
           const stored = JSON.parse(window.sessionStorage.getItem('latestPaymentReceipt') || '{}');
@@ -123,90 +151,11 @@
       }
 
       if (proofToken && viewReceiptLink) {
-        const receiptParams = new URLSearchParams();
-        receiptParams.set('token', proofToken);
-        if (supportedLanguage !== 'en') {
-          receiptParams.set('lang', supportedLanguage);
-        }
+        const receiptParams = new URLSearchParams({ token: proofToken });
+        if (supportedLanguage !== 'en') receiptParams.set('lang', supportedLanguage);
         viewReceiptLink.href = `receipt.html?${receiptParams.toString()}`;
         viewReceiptLink.hidden = false;
       }
-
-      function loadEmailJsSdk() {
-        return new Promise((resolve, reject) => {
-          if (window.emailjs) {
-            resolve(window.emailjs);
-            return;
-          }
-
-          const existingScript = document.querySelector('script[src*="@emailjs/browser"]');
-          if (existingScript) {
-            existingScript.addEventListener('load', () => resolve(window.emailjs), { once: true });
-            existingScript.addEventListener('error', reject, { once: true });
-            return;
-          }
-
-          const script = document.createElement('script');
-          script.src = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
-          script.async = true;
-          script.onload = () => resolve(window.emailjs);
-          script.onerror = reject;
-          document.head.appendChild(script);
-        });
-      }
-
-      async function sendPendingPaymentUploadNotification() {
-        const pendingNotification = window.sessionStorage.getItem('pendingPaymentUploadNotification');
-        if (!pendingNotification) {
-          return;
-        }
-
-        let payload;
-        try {
-          payload = JSON.parse(pendingNotification);
-        } catch (error) {
-          console.error('Payment screenshot EmailJS notification payload error:', error);
-          window.sessionStorage.removeItem('pendingPaymentUploadNotification');
-          return;
-        }
-
-        try {
-          const emailjs = await loadEmailJsSdk();
-          emailjs.init({ publicKey: 'SSTlr7vq0twaIZBQB' });
-
-          const emailResult = await emailjs.send('service_h4bj82g', 'template_q4puaat', {
-            email: 'privatepropertyg@gmail.com',
-            to_email: 'privatepropertyg@gmail.com',
-            recipient_email: 'privatepropertyg@gmail.com',
-            recipient: 'privatepropertyg@gmail.com',
-            subject: 'New Payment Screenshot Uploaded',
-            cloudinary_url: payload.cloudinaryUrl,
-            image_url: payload.cloudinaryUrl,
-            payment_screenshot_url: payload.cloudinaryUrl,
-            upload_timestamp: payload.uploadTimestamp,
-            current_language: payload.currentLanguage || supportedLanguage,
-            language: payload.currentLanguage || supportedLanguage,
-            application_id: payload.applicationId || 'Not provided',
-            applicant_email: payload.applicantEmail || 'Not provided',
-            applicant_name: payload.applicantName || 'Not provided',
-            public_id: payload.publicId || 'Not provided',
-            message: [
-              'New Payment Screenshot Uploaded',
-              `Cloudinary image URL: ${payload.cloudinaryUrl}`,
-              `Upload timestamp: ${payload.uploadTimestamp}`,
-              `Current language: ${payload.currentLanguage || supportedLanguage}`,
-              `Application ID: ${payload.applicationId || 'Not provided'}`
-            ].join('\n')
-          });
-
-          console.log('Payment screenshot EmailJS notification sent successfully:', emailResult);
-          window.sessionStorage.removeItem('pendingPaymentUploadNotification');
-        } catch (error) {
-          console.error('Payment screenshot EmailJS notification failed:', error);
-        }
-      }
-
-      sendPendingPaymentUploadNotification();
 
       if (proofToken && window.PPM_SUPABASE?.isConfigured?.()) {
         window.PPM_SUPABASE.getReceiptByToken(proofToken).then((receipt) => {
@@ -214,15 +163,15 @@
             amountLine.textContent = `Amount detected: ${receipt.amount_display} (pending verification)`;
             amountLine.hidden = false;
           }
-        }).catch((error) => {
-          console.warn('Could not load receipt details:', error);
-        });
-      }
-
-      if (window.PPM_I18N && typeof window.PPM_I18N.applyLanguage === 'function') {
-        window.PPM_I18N.applyLanguage(supportedLanguage);
+        }).catch((error) => console.warn('Could not load receipt details:', error));
       }
     })();
+  </script>
+  <script src="/apply-scripts/i18n-extensions.js"></script>
+  <script src="/apply-scripts/i18n-apply-form.js"></script>
+  <script src="/apply-scripts/script.js"></script>
+  <script>
+    document.title = 'Payment Confirmation | Westbridge Properties';
   </script>
 </body>
 </html>
